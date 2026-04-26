@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "彼采葛兮，一日不见，如三月兮。",
+    "彼采萧兮，一日不见，如三秋兮。",
+    "彼采艾兮，一日不见，如三岁兮。"
+  ],
+  "text_zh_tw": [
+    "彼采葛兮，一日不見，如三月兮。",
+    "彼采蕭兮，一日不見，如三秋兮。",
+    "彼采艾兮，一日不見，如三歲兮。"
+  ],
+  "text_en": [
+    "Cai Ge, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “彼采葛兮, 一日不見, 如三月兮.”, with emphasis on vine, mugwort, waiting, longing, urgency, and love, sense of time.",
+    "Cai Ge, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “彼采蕭兮, 一日不見, 如三秋兮.”, with emphasis on vine, mugwort, waiting, longing, urgency, and love, sense of time.",
+    "Cai Ge, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “彼采艾兮, 一日不見, 如三歲兮.”, with emphasis on vine, mugwort, waiting, longing, urgency, and love, sense of time."
+  ],
+  "id": "cai-ge",
+  "section": "guofeng",
+  "subgroup_id": "wang-feng",
+  "region_id": "wang-feng"
+}

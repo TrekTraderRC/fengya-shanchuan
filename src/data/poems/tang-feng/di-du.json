@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "有杕之杜，其叶湑湑。\n独行踽踽，岂无他人？不如我同父。\n嗟行之人，胡不比焉？"
+  ],
+  "text_zh_tw": [
+    "有杕之杜，其叶湑湑。\n独行踽踽，岂無他人？不如我同父。\n嗟行之人，胡不比焉？"
+  ],
+  "text_en": [
+    "Working English rendering: loneliness and kinship. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "di-du",
+  "section": "guofeng",
+  "subgroup_id": "tang-feng",
+  "region_id": "tang-feng"
+}

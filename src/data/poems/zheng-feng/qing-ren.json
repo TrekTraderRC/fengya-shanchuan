@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "清人在彭，驷介旁旁。\n二矛重英，河上乎翱翔。\n\n清人在消，驷介麃麃。\n二矛重乔，河上乎逍遥。\n\n清人在轴，驷介陶陶。\n左旋右抽，中军作好。"
+  ],
+  "text_zh_tw": [
+    "清人在彭，驷介旁旁。\n二矛重英，河上乎翱翔。\n\n清人在消，驷介麃麃。\n二矛重乔，河上乎逍遥。\n\n清人在轴，驷介陶陶。\n左旋右抽，中军作好。"
+  ],
+  "text_en": [
+    "Working English rendering: martial display by the river. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "qing-ren",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

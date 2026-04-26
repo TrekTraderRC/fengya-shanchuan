@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "敝笱在梁，其鱼鲂鳏。\n齐子归止，其从如云。\n\n敝笱在梁，其鱼鲂鱮。\n齐子归止，其从如雨。\n\n敝笱在梁，其鱼唯唯。\n齐子归止，其从如水。"
+  ],
+  "text_zh_tw": [
+    "敝笱在梁，其鱼魴鳏。\n齐子歸止，其从如云。\n\n敝笱在梁，其鱼魴鱮。\n齐子歸止，其从如雨。\n\n敝笱在梁，其鱼唯唯。\n齐子歸止，其从如水。"
+  ],
+  "text_en": [
+    "Working English rendering: broken basket and ceremonial following. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "bi-gou",
+  "section": "guofeng",
+  "subgroup_id": "qi-feng",
+  "region_id": "qi-feng"
+}

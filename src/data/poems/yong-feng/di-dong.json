@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "蝃蝀在东，莫之敢指。\n女子有行，远父母兄弟。",
+    "朝跻于西，崇朝其雨。\n女子有行，远兄弟父母。",
+    "乃如之人也，怀昏姻也。\n大无信也，不知命也。"
+  ],
+  "text_zh_tw": [
+    "蝃蝀在東，莫之敢指。\n女子有行，遠父母兄弟。",
+    "朝隮于西，崇朝其雨。\n女子有行，遠兄弟父母。",
+    "乃如之人也，懷昏姻也。\n大無信也，不知命也。"
+  ],
+  "text_en": [
+    "Di Dong, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “蝃蝀在東, 莫之敢指.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Di Dong, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “朝隮于西, 崇朝其雨.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Di Dong, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “乃如之人也, 懷昏姻也.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "di-dong",
+  "section": "guofeng",
+  "subgroup_id": "yong-feng",
+  "region_id": "yong-feng"
+}

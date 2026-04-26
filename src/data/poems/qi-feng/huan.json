@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "子之还兮，遭我乎峱之间兮。\n并驱从两肩兮，揖我谓我儇兮。\n\n子之茂兮，遭我乎峱之道兮。\n并驱从两牡兮，揖我谓我好兮。\n\n子之昌兮，遭我乎峱之阳兮。\n并驱从两狼兮，揖我谓我臧兮。"
+  ],
+  "text_zh_tw": [
+    "子之还兮，遭我乎峱之间兮。\n并驅从两肩兮，揖我谓我儇兮。\n\n子之茂兮，遭我乎峱之道兮。\n并驅从两牡兮，揖我谓我好兮。\n\n子之昌兮，遭我乎峱之阳兮。\n并驅从两狼兮，揖我谓我臧兮。"
+  ],
+  "text_en": [
+    "Working English rendering: encounter during the hunt. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "huan",
+  "section": "guofeng",
+  "subgroup_id": "qi-feng",
+  "region_id": "qi-feng"
+}

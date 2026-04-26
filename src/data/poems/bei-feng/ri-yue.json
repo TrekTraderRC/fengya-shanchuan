@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "日居月诸，照臨下土。\n乃如之人兮，逝不古处。\n胡能有定？宁不我顾。",
+    "日居月诸，下土是冒。\n乃如之人兮，逝不相好。\n胡能有定？宁不我报。",
+    "日居月诸，出自东方。\n乃如之人兮，德音无良。\n胡能有定？俾也可忘。",
+    "日居月诸，东方自出。\n父兮母兮，畜我不卒。\n胡能有定？报我不述。"
+  ],
+  "text_zh_tw": [
+    "日居月諸，照臨下土。\n乃如之人兮，逝不古處。\n胡能有定？寧不我顧。",
+    "日居月諸，下土是冒。\n乃如之人兮，逝不相好。\n胡能有定？寧不我報。",
+    "日居月諸，出自東方。\n乃如之人兮，德音無良。\n胡能有定？俾也可忘。",
+    "日居月諸，東方自出。\n父兮母兮，畜我不卒。\n胡能有定？報我不述。"
+  ],
+  "text_en": [
+    "Ri Yue, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “日居月諸, 照臨下土.”, with emphasis on sun and moon, sky, light, resentment, loneliness, and love, loss.",
+    "Ri Yue, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “日居月諸, 下土是冒.”, with emphasis on sun and moon, sky, light, resentment, loneliness, and love, loss.",
+    "Ri Yue, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “日居月諸, 出自東方.”, with emphasis on sun and moon, sky, light, resentment, loneliness, and love, loss.",
+    "Ri Yue, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “日居月諸, 東方自出.”, with emphasis on sun and moon, sky, light, resentment, loneliness, and love, loss."
+  ],
+  "id": "ri-yue",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

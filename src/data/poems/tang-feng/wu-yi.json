@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "岂曰无衣七兮？不如子之衣，安且吉兮。\n\n岂曰无衣六兮？不如子之衣，安且燠兮。"
+  ],
+  "text_zh_tw": [
+    "岂曰無衣七兮？不如子之衣，安且吉兮。\n\n岂曰無衣六兮？不如子之衣，安且燠兮。"
+  ],
+  "text_en": [
+    "Working English rendering: clothes, comfort, ritual fit. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "wu-yi",
+  "section": "guofeng",
+  "subgroup_id": "tang-feng",
+  "region_id": "tang-feng"
+}

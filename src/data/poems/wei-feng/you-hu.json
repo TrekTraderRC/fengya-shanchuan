@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "有狐绥绥，在彼淇梁。\n心之忧矣，之子无裳。",
+    "有狐绥绥，在彼淇厉。\n心之忧矣，之子无帶。",
+    "有狐绥绥，在彼淇侧。\n心之忧矣，之子无服。"
+  ],
+  "text_zh_tw": [
+    "有狐綏綏，在彼淇梁。\n心之憂矣，之子無裳。",
+    "有狐綏綏，在彼淇厲。\n心之憂矣，之子無帶。",
+    "有狐綏綏，在彼淇側。\n心之憂矣，之子無服。"
+  ],
+  "text_en": [
+    "You Hu, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “有狐綏綏, 在彼淇梁.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "You Hu, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “有狐綏綏, 在彼淇厲.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "You Hu, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “有狐綏綏, 在彼淇側.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "you-hu",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "简兮简兮，方将万舞。\n日之方中，在前上处。",
+    "硕人俣俣，公庭万舞。\n有力如虎，执辔如组。",
+    "左手执籥，右手秉翟。\n赫如渥赭，公言锡爵。",
+    "山有榛，隰有苓。\n云谁之思？西方美人。\n彼美人兮，西方之人兮。"
+  ],
+  "text_zh_tw": [
+    "簡兮簡兮，方將萬舞。\n日之方中，在前上處。",
+    "碩人俁俁，公庭萬舞。\n有力如虎，執轡如組。",
+    "左手執籥，右手秉翟。\n赫如渥赭，公言錫爵。",
+    "山有榛，隰有苓。\n云誰之思？西方美人。\n彼美人兮，西方之人兮。"
+  ],
+  "text_en": [
+    "Jian Xi, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “簡兮簡兮, 方將萬舞.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Jian Xi, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “碩人俁俁, 公庭萬舞.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Jian Xi, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “左手執籥, 右手秉翟.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Jian Xi, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “山有榛, 隰有苓.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "jian-xi",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

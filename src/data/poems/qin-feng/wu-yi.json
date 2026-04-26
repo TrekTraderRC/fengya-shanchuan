@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "岂曰无衣，与子同袍。\n王于兴师，修我戈矛，与子同仇。",
+    "岂曰无衣，与子同泽。\n王于兴师，修我矛戟，与子偕作。",
+    "岂曰无衣，与子同裳。\n王于兴师，修我甲兵，与子偕行。"
+  ],
+  "text_zh_tw": [
+    "豈曰無衣，與子同袍。\n王于興師，脩我戈矛，與子同仇。",
+    "豈曰無衣，與子同澤。\n王于興師，脩我矛戟，與子偕作。",
+    "豈曰無衣，與子同裳。\n王于興師，脩我甲兵，與子偕行。"
+  ],
+  "text_en": [
+    "How shall it be said that you have no clothes?\nI will share my long robes with you.\nThe king is raising his forces;\nI will prepare my lance and spear,\nAnd will be your comrade.",
+    "How shall it be said that you have no clothes?\nI will share my under clothes with you.\nThe king is raising his forces;\nI will prepare my spear and lance,\nAnd will take the field with you.",
+    "How shall it be said that you have no clothes?\nI will share my lower garments with you.\nThe king is raising his forces;\nI will prepare my buffcoat and sharp weapons,\nAnd will march along with you."
+  ],
+  "id": "wu-yi",
+  "section": "guofeng",
+  "subgroup_id": "qin-feng",
+  "region_id": "qin-feng"
+}

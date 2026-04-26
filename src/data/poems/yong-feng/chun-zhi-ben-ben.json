@@ -1,0 +1,18 @@
+{
+  "text_zh_cn": [
+    "鶉之奔奔，鵲之强强。\n人之无良，我以为兄。",
+    "鵲之强强，鶉之奔奔。\n人之无良，我以为君。"
+  ],
+  "text_zh_tw": [
+    "鶉之奔奔，鵲之彊彊。\n人之無良，我以為兄。",
+    "鵲之彊彊，鶉之奔奔。\n人之無良，我以為君。"
+  ],
+  "text_en": [
+    "Chun Zhi Ben Ben, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “鶉之奔奔, 鵲之彊彊.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Chun Zhi Ben Ben, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “鵲之彊彊, 鶉之奔奔.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "chun-zhi-ben-ben",
+  "section": "guofeng",
+  "subgroup_id": "yong-feng",
+  "region_id": "yong-feng"
+}

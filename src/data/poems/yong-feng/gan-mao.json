@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "孑孑干旄，在浚之郊。\n素丝纰之，良馬四之。\n彼姝者子，何以畀之。",
+    "孑孑干旟，在浚之都。\n素丝组之，良馬五之。\n彼姝者子，何以予之。",
+    "孑孑干旌，在浚之城。\n素丝祝之，良馬六之。\n彼姝者子，何以告之。"
+  ],
+  "text_zh_tw": [
+    "孑孑干旄，在浚之郊。\n素絲紕之，良馬四之。\n彼姝者子，何以畀之。",
+    "孑孑干旟，在浚之都。\n素絲組之，良馬五之。\n彼姝者子，何以予之。",
+    "孑孑干旌，在浚之城。\n素絲祝之，良馬六之。\n彼姝者子，何以告之。"
+  ],
+  "text_en": [
+    "Gan Mao, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “孑孑干旄, 在浚之郊.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Gan Mao, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “孑孑干旟, 在浚之都.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Gan Mao, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “孑孑干旌, 在浚之城.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "gan-mao",
+  "section": "guofeng",
+  "subgroup_id": "yong-feng",
+  "region_id": "yong-feng"
+}

@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "新台有泚，河水弥弥。\n燕婉之求，籧篨不鲜。",
+    "新台有洒，河水浼浼。\n燕婉之求，籧篨不殄。",
+    "魚網之設，鸿则离之。\n燕婉之求，得此戚施。"
+  ],
+  "text_zh_tw": [
+    "新臺有泚，河水瀰瀰。\n燕婉之求，籧篨不鮮。",
+    "新臺有洒，河水浼浼。\n燕婉之求，籧篨不殄。",
+    "魚網之設，鴻則離之。\n燕婉之求，得此戚施。"
+  ],
+  "text_en": [
+    "Xin Tai, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “新臺有泚, 河水瀰瀰.”, with emphasis on new terrace, river, satire, satire, oppression, and marriage, satire.",
+    "Xin Tai, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “新臺有洒, 河水浼浼.”, with emphasis on new terrace, river, satire, satire, oppression, and marriage, satire.",
+    "Xin Tai, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “魚網之設, 鴻則離之.”, with emphasis on new terrace, river, satire, satire, oppression, and marriage, satire."
+  ],
+  "id": "xin-tai",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

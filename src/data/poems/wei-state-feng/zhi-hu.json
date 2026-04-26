@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "陟彼岵兮，瞻望父兮。\n父曰嗟予子行役，夙夜无已。\n上慎旃哉，犹来无止。\n\n陟彼屺兮，瞻望母兮。\n母曰嗟予季行役，夙夜无寐。\n上慎旃哉，犹来无弃。"
+  ],
+  "text_zh_tw": [
+    "陟彼岵兮，瞻望父兮。\n父曰嗟予子行役，夙夜無已。\n上慎旃哉，犹来無止。\n\n陟彼屺兮，瞻望母兮。\n母曰嗟予季行役，夙夜無寐。\n上慎旃哉，犹来無弃。"
+  ],
+  "text_en": [
+    "Working English rendering: climbing hills and missing parents. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "zhi-hu",
+  "section": "guofeng",
+  "subgroup_id": "wei-state-feng",
+  "region_id": "wei-state-feng"
+}

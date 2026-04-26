@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "北风其凉，雨雪其雱。\n惠而好我，携手同行。\n其虚其邪？既亟只且。",
+    "北风其喈，雨雪其霏。\n惠而好我，携手同归。\n其虚其邪？既亟只且。",
+    "莫赤匪狐，莫黑匪烏。\n惠而好我，携手同车。\n其虚其邪？既亟只且。"
+  ],
+  "text_zh_tw": [
+    "北風其涼，雨雪其雱。\n惠而好我，攜手同行。\n其虛其邪？既亟只且。",
+    "北風其喈，雨雪其霏。\n惠而好我，攜手同歸。\n其虛其邪？既亟只且。",
+    "莫赤匪狐，莫黑匪烏。\n惠而好我，攜手同車。\n其虛其邪？既亟只且。"
+  ],
+  "text_en": [
+    "Bei Feng, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “北風其涼, 雨雪其雱.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bei Feng, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “北風其喈, 雨雪其霏.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bei Feng, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “莫赤匪狐, 莫黑匪烏.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "bei-feng",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

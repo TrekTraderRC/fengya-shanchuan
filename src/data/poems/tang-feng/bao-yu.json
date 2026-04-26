@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "肃肃鸨羽，集于苞栩。\n王事靡盬，不能艺稷黍。\n父母何怙？悠悠苍天，曷其有所？"
+  ],
+  "text_zh_tw": [
+    "肃肃鴇羽，集于苞栩。\n王事靡盬，不能艺稷黍。\n父母何怙？悠悠蒼天，曷其有所？"
+  ],
+  "text_en": [
+    "Working English rendering: military service and neglected fields. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "bao-yu",
+  "section": "guofeng",
+  "subgroup_id": "tang-feng",
+  "region_id": "tang-feng"
+}

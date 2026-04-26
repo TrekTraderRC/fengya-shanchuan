@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "子之丰兮，俟我乎巷兮。\n悔予不送兮。\n\n子之昌兮，俟我乎堂兮。\n悔予不将兮。\n\n衣锦褧衣，裳锦褧裳。\n叔兮伯兮，驾予与行。\n\n裳锦褧裳，衣锦褧衣。\n叔兮伯兮，驾予与归。"
+  ],
+  "text_zh_tw": [
+    "子之豐兮，俟我乎巷兮。\n悔予不送兮。\n\n子之昌兮，俟我乎堂兮。\n悔予不將兮。\n\n衣锦褧衣，裳锦褧裳。\n叔兮伯兮，驾予与行。\n\n裳锦褧裳，衣锦褧衣。\n叔兮伯兮，驾予与歸。"
+  ],
+  "text_en": [
+    "Working English rendering: missed encounter and regret. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "feng",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

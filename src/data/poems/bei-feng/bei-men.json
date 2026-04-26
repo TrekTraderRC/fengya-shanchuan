@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "出自北门，忧心殷殷。\n终窭且贫，莫知我艰。\n已焉哉！天实为之，谓之何哉！",
+    "王事适我，政事一埤益我。\n我入自外，室人交遍谪我。\n已焉哉！天实为之，谓之何哉！",
+    "王事敦我，政事一埤遗我。\n我入自外，室人交遍摧我。\n已焉哉！天实为之，谓之何哉！"
+  ],
+  "text_zh_tw": [
+    "出自北門，憂心殷殷。\n終窶且貧，莫知我艱。\n已焉哉！天實為之，謂之何哉！",
+    "王事適我，政事一埤益我。\n我入自外，室人交遍謫我。\n已焉哉！天實為之，謂之何哉！",
+    "王事敦我，政事一埤遺我。\n我入自外，室人交遍摧我。\n已焉哉！天實為之，謂之何哉！"
+  ],
+  "text_en": [
+    "Bei Men, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “出自北門, 憂心殷殷.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bei Men, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “王事適我, 政事一埤益我.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bei Men, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “王事敦我, 政事一埤遺我.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "bei-men",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

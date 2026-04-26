@@ -1,0 +1,18 @@
+{
+  "text_zh_cn": [
+    "芄兰之支，童子佩觿。\n雖则佩觿，能不我知。\n容兮遂兮，垂帶悸兮。",
+    "芄兰之叶，童子佩韘。\n雖则佩韘，能不我甲。\n容兮遂兮，垂帶悸兮。"
+  ],
+  "text_zh_tw": [
+    "芄蘭之支，童子佩觿。\n雖則佩觿，能不我知。\n容兮遂兮，垂帶悸兮。",
+    "芄蘭之葉，童子佩韘。\n雖則佩韘，能不我甲。\n容兮遂兮，垂帶悸兮。"
+  ],
+  "text_en": [
+    "Wan Lan, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “芄蘭之支, 童子佩觿.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Wan Lan, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “芄蘭之葉, 童子佩韘.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "wan-lan",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

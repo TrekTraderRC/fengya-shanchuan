@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "叔于田，巷无居人。\n岂无居人？不如叔也，洵美且仁。\n\n叔于狩，巷无饮酒。\n岂无饮酒？不如叔也，洵美且好。\n\n叔适野，巷无服马。\n岂无服马？不如叔也，洵美且武。"
+  ],
+  "text_zh_tw": [
+    "叔于田，巷無居人。\n岂無居人？不如叔也，洵美且仁。\n\n叔于狩，巷無饮酒。\n岂無饮酒？不如叔也，洵美且好。\n\n叔適野，巷無服马。\n岂無服马？不如叔也，洵美且武。"
+  ],
+  "text_en": [
+    "Working English rendering: admiration for a hunter and noble man. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "shu-yu-tian",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

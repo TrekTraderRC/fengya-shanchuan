@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "静女其姝，俟我于城隅。\n爱而不见，搔首踟躇。",
+    "静女其娈，贻我彤管。\n彤管有炜，说怿女美。",
+    "自牧归荑，洵美且异。\n匪女之为美，美人之贻。"
+  ],
+  "text_zh_tw": [
+    "靜女其姝，俟我於城隅。\n愛而不見，搔首踟躕。",
+    "靜女其孌，貽我彤管。\n彤管有煒，說懌女美。",
+    "自牧歸荑，洵美且異。\n匪女之為美，美人之貽。"
+  ],
+  "text_en": [
+    "Jing Nu, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “靜女其姝, 俟我於城隅.”, with emphasis on city corner, red pipe, waiting, tenderness, affection, and love, meeting.",
+    "Jing Nu, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “靜女其孌, 貽我彤管.”, with emphasis on city corner, red pipe, waiting, tenderness, affection, and love, meeting.",
+    "Jing Nu, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “自牧歸荑, 洵美且異.”, with emphasis on city corner, red pipe, waiting, tenderness, affection, and love, meeting."
+  ],
+  "id": "jing-nu",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

@@ -1,0 +1,362 @@
+.text-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(70, 110, 150, 0.12), transparent 36%),
+    #050608;
+  color: #e6edf3;
+  padding: 36px 6vw 60px;
+  font-family: "Noto Serif SC", serif;
+}
+
+.text-header {
+  max-width: 1320px;
+  margin: 0 auto 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.text-header h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 0.04em;
+}
+
+.text-header p {
+  margin: 8px 0 0;
+  color: rgba(230, 237, 243, 0.68);
+}
+
+.text-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.text-actions button,
+.clear-btn {
+  border: 1px solid rgba(160, 200, 255, 0.22);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e6edf3;
+  padding: 9px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.text-actions button.active,
+.clear-btn:hover,
+.text-actions button:hover {
+  background: rgba(170, 215, 255, 0.9);
+  color: #06101a;
+}
+
+.text-layout {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 28px;
+}
+
+.regions-column {
+  min-height: 70vh;
+}
+
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-title-row h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.section-title-row span,
+.section-note {
+  color: rgba(230, 237, 243, 0.62);
+  font-size: 14px;
+}
+
+.region-list {
+  margin-top: 16px;
+  display: grid;
+  gap: 14px;
+  max-height: calc(100vh - 220px);
+  overflow: auto;
+  padding-right: 8px;
+}
+
+.text-region-card,
+.text-poem-card {
+  text-align: left;
+  border: 1px solid rgba(160, 200, 255, 0.16);
+  background:
+    linear-gradient(180deg, rgba(18, 24, 34, 0.88), rgba(10, 13, 20, 0.88));
+  color: #e6edf3;
+  border-radius: 18px;
+  padding: 18px;
+  cursor: pointer;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    background 0.22s ease;
+}
+
+.text-region-card:hover,
+.text-region-card.active,
+.text-poem-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(160, 220, 255, 0.55);
+  background:
+    linear-gradient(180deg, rgba(26, 44, 64, 0.92), rgba(10, 18, 28, 0.92));
+}
+
+.text-region-card h3,
+.text-poem-card h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.text-region-card small,
+.text-poem-card small {
+  display: block;
+  margin-top: 4px;
+  color: rgba(180, 215, 255, 0.68);
+}
+
+.text-region-card p,
+.text-poem-card p {
+  margin: 12px 0 0;
+  line-height: 1.65;
+  color: rgba(230, 237, 243, 0.78);
+}
+
+.en-text {
+  color: rgba(230, 237, 243, 0.52) !important;
+}
+
+.content-column {
+  min-width: 0;
+}
+
+.stage-slideshow {
+  position: relative;
+  height: 380px;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid rgba(160, 200, 255, 0.22);
+  background: rgba(10, 14, 22, 0.8);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.42);
+}
+
+.slide-image-wrap {
+  width: 100%;
+  height: 100%;
+  border: none;
+  padding: 0;
+  cursor: zoom-in;
+  background: transparent;
+  display: block;
+  text-align: left;
+}
+
+.slide-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.68) saturate(0.95);
+  transform: scale(1.02);
+  transition: transform 0.6s ease;
+}
+
+.slide-image-wrap:hover img {
+  transform: scale(1.07);
+}
+
+.slide-overlay {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  width: min(560px, 70%);
+  padding: 22px;
+  border-radius: 22px;
+  background: rgba(5, 9, 15, 0.62);
+  border: 1px solid rgba(160, 200, 255, 0.2);
+  backdrop-filter: blur(14px);
+}
+
+.slide-kicker {
+  color: rgba(170, 215, 255, 0.72);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.slide-overlay h2 {
+  margin: 8px 0 8px;
+  font-size: 30px;
+}
+
+.slide-overlay p {
+  margin: 0;
+  color: rgba(230, 237, 243, 0.78);
+  line-height: 1.65;
+}
+
+.slide-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 64px;
+  border: 1px solid rgba(160, 200, 255, 0.24);
+  background: rgba(5, 9, 15, 0.45);
+  color: #e6edf3;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 36px;
+}
+
+.slide-nav.left {
+  left: 18px;
+}
+
+.slide-nav.right {
+  right: 18px;
+}
+
+.slide-dots {
+  position: absolute;
+  right: 28px;
+  bottom: 24px;
+  display: flex;
+  gap: 8px;
+  z-index: 4;
+}
+
+.slide-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border-radius: 999px;
+  border: none;
+  background: rgba(230, 237, 243, 0.34);
+  cursor: pointer;
+}
+
+.slide-dots button.active {
+  background: rgba(170, 215, 255, 0.9);
+}
+
+.poems-section {
+  margin-top: 28px;
+}
+
+.poem-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.slide-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  cursor: zoom-out;
+}
+
+.slide-modal-inner {
+  position: relative;
+  max-width: 90vw;
+  max-height: 86vh;
+  cursor: default;
+}
+
+.slide-modal-inner img {
+  max-width: 100%;
+  max-height: 86vh;
+  border-radius: 24px;
+  border: 1px solid rgba(160, 200, 255, 0.32);
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.65);
+}
+
+.modal-close {
+  position: absolute;
+  right: -14px;
+  top: -14px;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid rgba(160, 200, 255, 0.32);
+  background: rgba(10, 18, 30, 0.9);
+  color: #e6edf3;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.region-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.region-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.region-list::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    rgba(180, 220, 255, 0.62),
+    rgba(90, 145, 210, 0.58)
+  );
+  border-radius: 999px;
+}
+
+@media (max-width: 1000px) {
+  .text-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .region-list {
+    max-height: none;
+  }
+
+  .poem-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stage-slideshow {
+    height: 300px;
+  }
+}
+
+@media (max-width: 640px) {
+  .text-page {
+    padding: 24px 18px 48px;
+  }
+
+  .text-header {
+    flex-direction: column;
+  }
+
+  .poem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .slide-overlay {
+    width: auto;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "萚兮萚兮，风其吹女。\n叔兮伯兮，倡予和女。\n\n萚兮萚兮，风其漂女。\n叔兮伯兮，倡予要女。"
+  ],
+  "text_zh_tw": [
+    "蘀兮蘀兮，風其吹女。\n叔兮伯兮，倡予和女。\n\n蘀兮蘀兮，風其漂女。\n叔兮伯兮，倡予要女。"
+  ],
+  "text_en": [
+    "Working English rendering: falling leaves and singing response. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "tuo-xi",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

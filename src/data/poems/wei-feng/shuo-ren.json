@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "硕人其颀，衣锦褧衣。\n齐侯之子，卫侯之妻。\n东宫之妹，邢侯之姨，谭公维私。",
+    "手如柔荑，肤如凝脂。\n领如蝤蛴，齿如瓠犀。\n螓首蛾眉，巧笑倩兮，美目盼兮。",
+    "硕人敖敖，说于農郊。\n四牡有骄，朱幩镳镳，翟茀以朝。\n大夫夙退，无使君劳。",
+    "河水洋洋，北流活活。\n施罛濊濊，鳣鲔发发。\n葭菼揭揭，庶姜孽孽，庶士有朅。"
+  ],
+  "text_zh_tw": [
+    "碩人其頎，衣錦褧衣。\n齊侯之子，衛侯之妻。\n東宮之妹，邢侯之姨，譚公維私。",
+    "手如柔荑，膚如凝脂。\n領如蝤蠐，齒如瓠犀。\n螓首蛾眉，巧笑倩兮，美目盼兮。",
+    "碩人敖敖，說于農郊。\n四牡有驕，朱幩鑣鑣，翟茀以朝。\n大夫夙退，無使君勞。",
+    "河水洋洋，北流活活。\n施罛濊濊，鱣鮪發發。\n葭菼揭揭，庶姜孽孽，庶士有朅。"
+  ],
+  "text_en": [
+    "Shuo Ren, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “碩人其頎, 衣錦褧衣.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Shuo Ren, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “手如柔荑, 膚如凝脂.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Shuo Ren, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “碩人敖敖, 說于農郊.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Shuo Ren, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “河水洋洋, 北流活活.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "shuo-ren",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

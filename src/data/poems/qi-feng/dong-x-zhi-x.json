@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "东方之日兮，彼姝者子，在我室兮。\n在我室兮，履我即兮。\n\n东方之月兮，彼姝者子，在我闼兮。\n在我闼兮，履我发兮。"
+  ],
+  "text_zh_tw": [
+    "東方之日兮，彼姝者子，在我室兮。\n在我室兮，履我即兮。\n\n東方之月兮，彼姝者子，在我闼兮。\n在我闼兮，履我发兮。"
+  ],
+  "text_en": [
+    "Working English rendering: eastern sunlight and intimacy. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "dong-x-zhi-x",
+  "section": "guofeng",
+  "subgroup_id": "qi-feng",
+  "region_id": "qi-feng"
+}

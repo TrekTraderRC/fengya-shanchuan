@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "绵绵葛藟，在河之浒。\n终远兄弟，谓他人父。\n谓他人父，亦莫我顾。",
+    "绵绵葛藟，在河之涘。\n终远兄弟，谓他人母。\n谓他人母，亦莫我有。",
+    "绵绵葛藟，在河之漘。\n终远兄弟，谓他人昆。\n谓他人昆，亦莫我闻。"
+  ],
+  "text_zh_tw": [
+    "綿綿葛藟，在河之滸。\n終遠兄弟，謂他人父。\n謂他人父，亦莫我顧。",
+    "綿綿葛藟，在河之涘。\n終遠兄弟，謂他人母。\n謂他人母，亦莫我有。",
+    "綿綿葛藟，在河之漘。\n終遠兄弟，謂他人昆。\n謂他人昆，亦莫我聞。"
+  ],
+  "text_en": [
+    "Ge Lei, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “綿綿葛藟, 在河之滸.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Ge Lei, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “綿綿葛藟, 在河之涘.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Ge Lei, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “綿綿葛藟, 在河之漘.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "ge-lei",
+  "section": "guofeng",
+  "subgroup_id": "wang-feng",
+  "region_id": "wang-feng"
+}

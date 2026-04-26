@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "鸡既鸣矣，朝既盈矣。\n匪鸡则鸣，苍蝇之声。\n\n东方明矣，朝既昌矣。\n匪东方则明，月出之光。\n\n虫飞薨薨，甘与子同梦。\n会且归矣，无庶予子憎。"
+  ],
+  "text_zh_tw": [
+    "雞既鳴矣，朝既盈矣。\n匪雞则鳴，蒼蝇之声。\n\n東方明矣，朝既昌矣。\n匪東方则明，月出之光。\n\n虫飞薨薨，甘与子同梦。\n会且歸矣，無庶予子憎。"
+  ],
+  "text_en": [
+    "Working English rendering: cockcrow and courtly morning. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "ji-ming",
+  "section": "guofeng",
+  "subgroup_id": "qi-feng",
+  "region_id": "qi-feng"
+}

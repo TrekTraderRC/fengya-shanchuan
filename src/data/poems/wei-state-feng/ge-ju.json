@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "纠纠葛屦，可以履霜。\n掺掺女手，可以缝裳。\n要之襋之，好人服之。"
+  ],
+  "text_zh_tw": [
+    "纠纠葛屨，可以履霜。\n掺掺女手，可以缝裳。\n要之襋之，好人服之。"
+  ],
+  "text_en": [
+    "Working English rendering: coarse shoes and domestic hardship. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "ge-ju",
+  "section": "guofeng",
+  "subgroup_id": "wei-state-feng",
+  "region_id": "wei-state-feng"
+}

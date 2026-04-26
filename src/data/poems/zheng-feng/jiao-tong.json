@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "彼狡童兮，不与我言兮。\n维子之故，使我不能餐兮。\n\n彼狡童兮，不与我食兮。\n维子之故，使我不能息兮。"
+  ],
+  "text_zh_tw": [
+    "彼狡童兮，不与我言兮。\n维子之故，使我不能餐兮。\n\n彼狡童兮，不与我食兮。\n维子之故，使我不能息兮。"
+  ],
+  "text_en": [
+    "Working English rendering: love complaint and silence. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "jiao-tong",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

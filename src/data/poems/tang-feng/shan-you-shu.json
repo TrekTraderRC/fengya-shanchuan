@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "山有枢，隰有榆。\n子有衣裳，弗曳弗娄。\n子有车马，弗驰弗驱。\n宛其死矣，他人是愉。"
+  ],
+  "text_zh_tw": [
+    "山有樞，隰有榆。\n子有衣裳，弗曳弗娄。\n子有車马，弗驰弗驅。\n宛其死矣，他人是愉。"
+  ],
+  "text_en": [
+    "Working English rendering: use what one has before death. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "shan-you-shu",
+  "section": "guofeng",
+  "subgroup_id": "tang-feng",
+  "region_id": "tang-feng"
+}

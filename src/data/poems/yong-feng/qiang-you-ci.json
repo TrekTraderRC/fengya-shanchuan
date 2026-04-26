@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "牆有茨，不可埽也。\n中冓之言，不可道也。\n所可道也，言之丑也。",
+    "牆有茨，不可襄也。\n中冓之言，不可详也。\n所可详也，言之长也。",
+    "牆有茨，不可束也。\n中冓之言，不可读也。\n所可读也，言之辱也。"
+  ],
+  "text_zh_tw": [
+    "牆有茨，不可埽也。\n中冓之言，不可道也。\n所可道也，言之醜也。",
+    "牆有茨，不可襄也。\n中冓之言，不可詳也。\n所可詳也，言之長也。",
+    "牆有茨，不可束也。\n中冓之言，不可讀也。\n所可讀也，言之辱也。"
+  ],
+  "text_en": [
+    "Qiang You Ci, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “牆有茨, 不可埽也.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Qiang You Ci, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “牆有茨, 不可襄也.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Qiang You Ci, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “牆有茨, 不可束也.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "qiang-you-ci",
+  "section": "guofeng",
+  "subgroup_id": "yong-feng",
+  "region_id": "yong-feng"
+}

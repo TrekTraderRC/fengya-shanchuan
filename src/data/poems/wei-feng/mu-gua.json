@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "投我以木瓜，报之以琼琚。\n匪报也，永以为好也。",
+    "投我以木桃，报之以琼瑶。\n匪报也，永以为好也。",
+    "投我以木李，报之以琼玖。\n匪报也，永以为好也。"
+  ],
+  "text_zh_tw": [
+    "投我以木瓜，報之以瓊琚。\n匪報也，永以為好也。",
+    "投我以木桃，報之以瓊瑤。\n匪報也，永以為好也。",
+    "投我以木李，報之以瓊玖。\n匪報也，永以為好也。"
+  ],
+  "text_en": [
+    "Mu Gua, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “投我以木瓜, 報之以瓊琚.”, with emphasis on quince, jade pendant, reciprocity, warmth, gratitude, and gift exchange, affection.",
+    "Mu Gua, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “投我以木桃, 報之以瓊瑤.”, with emphasis on quince, jade pendant, reciprocity, warmth, gratitude, and gift exchange, affection.",
+    "Mu Gua, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “投我以木李, 報之以瓊玖.”, with emphasis on quince, jade pendant, reciprocity, warmth, gratitude, and gift exchange, affection."
+  ],
+  "id": "mu-gua",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

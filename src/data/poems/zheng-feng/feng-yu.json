@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "风雨凄凄，鸡鸣喈喈。\n既见君子，云胡不夷？\n\n风雨潇潇，鸡鸣胶胶。\n既见君子，云胡不瘳？\n\n风雨如晦，鸡鸣不已。\n既见君子，云胡不喜？"
+  ],
+  "text_zh_tw": [
+    "風雨凄凄，雞鳴喈喈。\n既见君子，云胡不夷？\n\n風雨潇潇，雞鳴胶胶。\n既见君子，云胡不瘳？\n\n風雨如晦，雞鳴不已。\n既见君子，云胡不喜？"
+  ],
+  "text_en": [
+    "Working English rendering: storm and reunion. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "feng-yu",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

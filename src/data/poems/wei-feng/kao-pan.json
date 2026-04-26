@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "考槃在涧，硕人之宽。\n独寐寤言，永矢弗谖。",
+    "考槃在阿，硕人之薖。\n独寐寤歌，永矢弗過。",
+    "考槃在陸，硕人之轴。\n独寐寤宿，永矢弗告。"
+  ],
+  "text_zh_tw": [
+    "考槃在澗，碩人之寬。\n獨寐寤言，永矢弗諼。",
+    "考槃在阿，碩人之薖。\n獨寐寤歌，永矢弗過。",
+    "考槃在陸，碩人之軸。\n獨寐寤宿，永矢弗告。"
+  ],
+  "text_en": [
+    "Kao Pan, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “考槃在澗, 碩人之寬.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Kao Pan, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “考槃在阿, 碩人之薖.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Kao Pan, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “考槃在陸, 碩人之軸.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "kao-pan",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

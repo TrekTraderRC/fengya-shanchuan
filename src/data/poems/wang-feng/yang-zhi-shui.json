@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "扬之水，不流束薪。\n彼其之子，不与我戍申。\n怀哉怀哉，曷月予还归哉。",
+    "扬之水，不流束楚。\n彼其之子，不与我戍甫。\n怀哉怀哉，曷月予还归哉。",
+    "扬之水，不流束蒲。\n彼其之子，不与我戍许。\n怀哉怀哉，曷月予还归哉。"
+  ],
+  "text_zh_tw": [
+    "揚之水，不流束薪。\n彼其之子，不與我戍申。\n懷哉懷哉，曷月予還歸哉。",
+    "揚之水，不流束楚。\n彼其之子，不與我戍甫。\n懷哉懷哉，曷月予還歸哉。",
+    "揚之水，不流束蒲。\n彼其之子，不與我戍許。\n懷哉懷哉，曷月予還歸哉。"
+  ],
+  "text_en": [
+    "Yang Zhi Shui, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “揚之水, 不流束薪.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Yang Zhi Shui, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “揚之水, 不流束楚.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Yang Zhi Shui, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “揚之水, 不流束蒲.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "yang-zhi-shui",
+  "section": "guofeng",
+  "subgroup_id": "wang-feng",
+  "region_id": "wang-feng"
+}

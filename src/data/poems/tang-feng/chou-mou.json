@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "绸缪束薪，三星在天。\n今夕何夕，见此良人。\n子兮子兮，如此良人何！\n\n绸缪束刍，三星在隅。\n今夕何夕，见此邂逅。"
+  ],
+  "text_zh_tw": [
+    "綢繆束薪，三星在天。\n今夕何夕，见此良人。\n子兮子兮，如此良人何！\n\n綢繆束刍，三星在隅。\n今夕何夕，见此邂逅。"
+  ],
+  "text_en": [
+    "Working English rendering: bound firewood, stars, wedding night. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "chou-mou",
+  "section": "guofeng",
+  "subgroup_id": "tang-feng",
+  "region_id": "tang-feng"
+}

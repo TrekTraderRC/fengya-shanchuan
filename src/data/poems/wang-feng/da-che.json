@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "大车槛槛，毳衣如菼。\n岂不尔思？畏子不敢。",
+    "大车啍啍，毳衣如璊。\n岂不尔思？畏子不奔。",
+    "谷则异室，死则同穴。\n谓予不信，有如皎日。"
+  ],
+  "text_zh_tw": [
+    "大車檻檻，毳衣如菼。\n豈不爾思？畏子不敢。",
+    "大車啍啍，毳衣如璊。\n豈不爾思？畏子不奔。",
+    "穀則異室，死則同穴。\n謂予不信，有如皦日。"
+  ],
+  "text_en": [
+    "Da Che, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “大車檻檻, 毳衣如菼.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Da Che, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “大車啍啍, 毳衣如璊.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Da Che, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “穀則異室, 死則同穴.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "da-che",
+  "section": "guofeng",
+  "subgroup_id": "wang-feng",
+  "region_id": "wang-feng"
+}

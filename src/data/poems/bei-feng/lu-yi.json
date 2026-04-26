@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "绿兮衣兮，绿衣黄里。\n心之忧矣，曷维其已。",
+    "绿兮衣兮，绿衣黄裳。\n心之忧矣，曷维其亡。",
+    "绿兮丝兮，女所治兮。\n我思古人，俾无尤兮。",
+    "絺兮绤兮，凄其以风。\n我思古人，实获我心。"
+  ],
+  "text_zh_tw": [
+    "綠兮衣兮，綠衣黃裏。\n心之憂矣，曷維其已。",
+    "綠兮衣兮，綠衣黃裳。\n心之憂矣，曷維其亡。",
+    "綠兮絲兮，女所治兮。\n我思古人，俾無訧兮。",
+    "絺兮綌兮，淒其以風。\n我思古人，實獲我心。"
+  ],
+  "text_en": [
+    "Lu Yi, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “綠兮衣兮, 綠衣黃裏.”, with emphasis on clothing, color, old object, grief, remembrance, and mourning, marriage.",
+    "Lu Yi, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “綠兮衣兮, 綠衣黃裳.”, with emphasis on clothing, color, old object, grief, remembrance, and mourning, marriage.",
+    "Lu Yi, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “綠兮絲兮, 女所治兮.”, with emphasis on clothing, color, old object, grief, remembrance, and mourning, marriage.",
+    "Lu Yi, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “絺兮綌兮, 淒其以風.”, with emphasis on clothing, color, old object, grief, remembrance, and mourning, marriage."
+  ],
+  "id": "lu-yi",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "伯兮朅兮，邦之桀兮。\n伯也执殳，为王前驱。",
+    "自伯之东，首如飞蓬。\n岂无膏沐，谁适为容。",
+    "其雨其雨，杲杲出日。\n願言思伯，甘心首疾。",
+    "焉得谖草，言树之背。\n願言思伯，使我心痗。"
+  ],
+  "text_zh_tw": [
+    "伯兮朅兮，邦之桀兮。\n伯也執殳，為王前驅。",
+    "自伯之東，首如飛蓬。\n豈無膏沐，誰適為容。",
+    "其雨其雨，杲杲出日。\n願言思伯，甘心首疾。",
+    "焉得諼草，言樹之背。\n願言思伯，使我心痗。"
+  ],
+  "text_en": [
+    "Bo Xi, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “伯兮朅兮, 邦之桀兮.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bo Xi, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “自伯之東, 首如飛蓬.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bo Xi, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “其雨其雨, 杲杲出日.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Bo Xi, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “焉得諼草, 言樹之背.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "bo-xi",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "青青子衿，悠悠我心。\n纵我不往，子宁不嗣音？\n\n青青子佩，悠悠我思。\n纵我不往，子宁不来？\n\n挑兮达兮，在城阙兮。\n一日不见，如三月兮。"
+  ],
+  "text_zh_tw": [
+    "青青子衿，悠悠我心。\n纵我不往，子宁不嗣音？\n\n青青子佩，悠悠我思。\n纵我不往，子宁不来？\n\n挑兮达兮，在城阙兮。\n一日不见，如三月兮。"
+  ],
+  "text_en": [
+    "Working English rendering: longing at the city tower. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "zi-jin",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

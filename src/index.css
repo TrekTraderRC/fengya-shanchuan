@@ -1,0 +1,41 @@
+@import "tailwindcss";
+/* 中文主字体 */
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("/fonts/LXGWWenKai-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* 全局 */
+body {
+  font-family:
+    "LXGW WenKai",
+    "Noto Serif SC",
+    serif;
+}
+
+/* 标题 */
+h1, h2, h3 {
+  font-family:
+    "LXGW WenKai",
+    "Noto Serif SC",
+    serif;
+  letter-spacing: 0.05em;
+}
+
+/* 英文 */
+.en-text {
+  font-family: "Cormorant Garamond", serif;
+}

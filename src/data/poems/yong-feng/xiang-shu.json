@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "相鼠有皮，人而无仪。\n人而无仪，不死何为。",
+    "相鼠有齿，人而无止。\n人而无止，不死何俟。",
+    "相鼠有体，人而无礼。\n人而无礼，胡不遄死。"
+  ],
+  "text_zh_tw": [
+    "相鼠有皮，人而無儀。\n人而無儀，不死何為。",
+    "相鼠有齒，人而無止。\n人而無止，不死何俟。",
+    "相鼠有體，人而無禮。\n人而無禮，胡不遄死。"
+  ],
+  "text_en": [
+    "Xiang Shu, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “相鼠有皮, 人而無儀.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Xiang Shu, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “相鼠有齒, 人而無止.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Xiang Shu, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “相鼠有體, 人而無禮.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "xiang-shu",
+  "section": "guofeng",
+  "subgroup_id": "yong-feng",
+  "region_id": "yong-feng"
+}

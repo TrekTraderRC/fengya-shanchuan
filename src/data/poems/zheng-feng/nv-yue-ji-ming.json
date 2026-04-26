@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "女曰鸡鸣，士曰昧旦。\n子兴视夜，明星有烂。\n将翱将翔，弋凫与雁。\n\n弋言加之，与子宜之。\n宜言饮酒，与子偕老。\n琴瑟在御，莫不静好。\n\n知子之来之，杂佩以赠之。\n知子之顺之，杂佩以问之。\n知子之好之，杂佩以报之。"
+  ],
+  "text_zh_tw": [
+    "女曰雞鳴，士曰昧旦。\n子兴视夜，明星有烂。\n將翱將翔，弋凫与雁。\n\n弋言加之，与子宜之。\n宜言饮酒，与子偕老。\n琴瑟在御，莫不静好。\n\n知子之来之，杂佩以赠之。\n知子之顺之，杂佩以问之。\n知子之好之，杂佩以报之。"
+  ],
+  "text_en": [
+    "Working English rendering: domestic dawn conversation. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "nv-yue-ji-ming",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

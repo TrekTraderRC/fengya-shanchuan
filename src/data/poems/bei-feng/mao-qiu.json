@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "旄丘之葛兮，何誕之節兮。\n叔兮伯兮，何多日也。",
+    "何其处也？必有与也。\n何其久也？必有以也。",
+    "狐裘蒙戎，匪车不东。\n叔兮伯兮，靡所与同。",
+    "琐兮尾兮，流离之子。\n叔兮伯兮，褎如充耳。"
+  ],
+  "text_zh_tw": [
+    "旄丘之葛兮，何誕之節兮。\n叔兮伯兮，何多日也。",
+    "何其處也？必有與也。\n何其久也？必有以也。",
+    "狐裘蒙戎，匪車不東。\n叔兮伯兮，靡所與同。",
+    "瑣兮尾兮，流離之子。\n叔兮伯兮，褎如充耳。"
+  ],
+  "text_en": [
+    "Mao Qiu, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “旄丘之葛兮, 何誕之節兮.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Mao Qiu, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “何其處也？必有與也.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Mao Qiu, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “狐裘蒙戎, 匪車不東.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Mao Qiu, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “瑣兮尾兮, 流離之子.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "mao-qiu",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

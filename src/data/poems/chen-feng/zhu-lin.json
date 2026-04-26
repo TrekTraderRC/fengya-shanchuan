@@ -1,0 +1,18 @@
+{
+  "text_zh_cn": [
+    "胡为乎株林，从夏南。\n匪适株林，从夏南。",
+    "驾我乘马，说于株野。\n乘我乘驹，朝食于株。"
+  ],
+  "text_zh_tw": [
+    "胡為乎株林，從夏南。\n匪適株林，從夏南。",
+    "駕我乘馬，說于株野。\n乘我乘駒，朝食于株。"
+  ],
+  "text_en": [
+    "What does he in Zhulin?\nHe is going after Xianan.\nHe is not going to Zhulin;\nHe is going after Xianan.",
+    "' Yoke for me my team of horses;\nI will rest in the country about Zhu.\nI will drive my team of colts,\nAnd breakfast at Zhu.'"
+  ],
+  "id": "zhu-lin",
+  "section": "guofeng",
+  "subgroup_id": "chen-feng",
+  "region_id": "chen-feng"
+}

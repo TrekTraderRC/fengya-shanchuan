@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "籊籊竹竿，以钓于淇。\n岂不尔思？远莫致之。",
+    "泉源在左，淇水在右。\n女子有行，远父母兄弟。",
+    "淇水在右，泉源在左。\n巧笑之瑳，佩玉之傩。",
+    "淇水滺滺，桧楫松舟。\n驾言出游，以写我忧。"
+  ],
+  "text_zh_tw": [
+    "籊籊竹竿，以釣于淇。\n豈不爾思？遠莫致之。",
+    "泉源在左，淇水在右。\n女子有行，遠父母兄弟。",
+    "淇水在右，泉源在左。\n巧笑之瑳，佩玉之儺。",
+    "淇水滺滺，檜楫松舟。\n駕言出遊，以寫我憂。"
+  ],
+  "text_en": [
+    "Zhu Gan, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “籊籊竹竿, 以釣于淇.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Zhu Gan, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “泉源在左, 淇水在右.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Zhu Gan, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “淇水在右, 泉源在左.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Zhu Gan, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “淇水滺滺, 檜楫松舟.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "zhu-gan",
+  "section": "guofeng",
+  "subgroup_id": "wei-feng",
+  "region_id": "wei-feng"
+}

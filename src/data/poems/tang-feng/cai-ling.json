@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "采苓采苓，首阳之巅。\n人之为言，苟亦无信。\n舍旃舍旃，苟亦无然。\n人之为言，胡得焉？"
+  ],
+  "text_zh_tw": [
+    "采苓采苓，首阳之巅。\n人之為言，苟亦無信。\n舍旃舍旃，苟亦無然。\n人之為言，胡得焉？"
+  ],
+  "text_en": [
+    "Working English rendering: gathering herbs and warning against rumors. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "cai-ling",
+  "section": "guofeng",
+  "subgroup_id": "tang-feng",
+  "region_id": "tang-feng"
+}

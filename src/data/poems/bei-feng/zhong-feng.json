@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "终风且暴，顾我则笑。\n谑浪笑敖，中心是悼。",
+    "终风且霾，惠然肯来。\n莫往莫来，悠悠我思。",
+    "终风且曀，不日有曀。\n寤言不寐，願言则嚏。",
+    "曀曀其阴，虺虺其雷。\n寤言不寐，願言则怀。"
+  ],
+  "text_zh_tw": [
+    "終風且暴，顧我則笑。\n謔浪笑敖，中心是悼。",
+    "終風且霾，惠然肯來。\n莫往莫來，悠悠我思。",
+    "終風且曀，不日有曀。\n寤言不寐，願言則嚏。",
+    "曀曀其陰，虺虺其靁。\n寤言不寐，願言則懷。"
+  ],
+  "text_en": [
+    "Zhong Feng, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “終風且暴, 顧我則笑.”, with emphasis on wind, clouds, rain, resentment, unease, and love, emotional turbulence.",
+    "Zhong Feng, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “終風且霾, 惠然肯來.”, with emphasis on wind, clouds, rain, resentment, unease, and love, emotional turbulence.",
+    "Zhong Feng, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “終風且曀, 不日有曀.”, with emphasis on wind, clouds, rain, resentment, unease, and love, emotional turbulence.",
+    "Zhong Feng, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “曀曀其陰, 虺虺其靁.”, with emphasis on wind, clouds, rain, resentment, unease, and love, emotional turbulence."
+  ],
+  "id": "zhong-feng",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

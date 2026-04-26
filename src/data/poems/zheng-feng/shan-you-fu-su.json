@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "山有扶苏，隰有荷华。\n不见子都，乃见狂且。\n\n山有乔松，隰有游龙。\n不见子充，乃见狡童。"
+  ],
+  "text_zh_tw": [
+    "山有扶蘇，隰有荷华。\n不见子都，乃见狂且。\n\n山有乔松，隰有游龙。\n不见子充，乃见狡童。"
+  ],
+  "text_en": [
+    "Working English rendering: playful contrast of beauty and awkwardness. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "shan-you-fu-su",
+  "section": "guofeng",
+  "subgroup_id": "zheng-feng",
+  "region_id": "zheng-feng"
+}

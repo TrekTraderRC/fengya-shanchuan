@@ -1,0 +1,15 @@
+{
+  "text_zh_cn": [
+    "东方未明，颠倒衣裳。\n颠之倒之，自公召之。\n\n东方未晞，颠倒裳衣。\n倒之颠之，自公令之。\n\n折柳樊圃，狂夫瞿瞿。\n不能辰夜，不夙则莫。"
+  ],
+  "text_zh_tw": [
+    "東方未明，颠倒衣裳。\n颠之倒之，自公召之。\n\n東方未晞，颠倒裳衣。\n倒之颠之，自公令之。\n\n折柳樊圃，狂夫瞿瞿。\n不能辰夜，不夙则莫。"
+  ],
+  "text_en": [
+    "Working English rendering: summons before dawn. This field is prepared for the Fengya Shanchuan interface and can be refined into a literary translation later."
+  ],
+  "id": "dong-x-wei-ming",
+  "section": "guofeng",
+  "subgroup_id": "qi-feng",
+  "region_id": "qi-feng"
+}

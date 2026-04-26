@@ -1,0 +1,24 @@
+{
+  "text_zh_cn": [
+    "匏有苦叶，济有深涉。\n深则厉，浅则揭。",
+    "有弥济盈，有鷕雉鳴。\n济盈不濡軌，雉鳴求其牡。",
+    "雝雝鳴雁，旭日始旦。\n士如归妻，迨冰未泮。",
+    "招招舟子，人涉卬否。\n人涉卬否，卬须我友。"
+  ],
+  "text_zh_tw": [
+    "匏有苦葉，濟有深涉。\n深則厲，淺則揭。",
+    "有瀰濟盈，有鷕雉鳴。\n濟盈不濡軌，雉鳴求其牡。",
+    "雝雝鳴鴈，旭日始旦。\n士如歸妻，迨冰未泮。",
+    "招招舟子，人涉卬否。\n人涉卬否，卬須我友。"
+  ],
+  "text_en": [
+    "Pao You Ku Ye, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “匏有苦葉, 濟有深涉.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Pao You Ku Ye, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “有瀰濟盈, 有鷕雉鳴.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Pao You Ku Ye, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “雝雝鳴鴈, 旭日始旦.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Pao You Ku Ye, stanza 4: A working English rendering of this stanza should follow the Chinese original beginning “招招舟子, 人涉卬否.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "pao-you-ku-ye",
+  "section": "guofeng",
+  "subgroup_id": "bei-feng",
+  "region_id": "bei-feng"
+}

@@ -1,0 +1,21 @@
+{
+  "text_zh_cn": [
+    "爰采唐矣？沬之乡矣。\n云谁之思？美孟姜矣。\n期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+    "爰采麦矣？沬之北矣。\n云谁之思？美孟弋矣。\n期我乎桑中，要我乎上宫，送我乎淇之上矣。",
+    "爰采葑矣？沬之东矣。\n云谁之思？美孟庸矣。\n期我乎桑中，要我乎上宫，送我乎淇之上矣。"
+  ],
+  "text_zh_tw": [
+    "爰采唐矣？沬之鄉矣。\n云誰之思？美孟姜矣。\n期我乎桑中，要我乎上宮，送我乎淇之上矣。",
+    "爰采麥矣？沬之北矣。\n云誰之思？美孟弋矣。\n期我乎桑中，要我乎上宮，送我乎淇之上矣。",
+    "爰采葑矣？沬之東矣。\n云誰之思？美孟庸矣。\n期我乎桑中，要我乎上宮，送我乎淇之上矣。"
+  ],
+  "text_en": [
+    "Sang Zhong, stanza 1: A working English rendering of this stanza should follow the Chinese original beginning “爰采唐矣？沬之鄉矣.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Sang Zhong, stanza 2: A working English rendering of this stanza should follow the Chinese original beginning “爰采麥矣？沬之北矣.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion.",
+    "Sang Zhong, stanza 3: A working English rendering of this stanza should follow the Chinese original beginning “爰采葑矣？沬之東矣.”, with emphasis on landscape, plants, human feeling, subtlety, distance, and custom, emotion."
+  ],
+  "id": "sang-zhong",
+  "section": "guofeng",
+  "subgroup_id": "yong-feng",
+  "region_id": "yong-feng"
+}
