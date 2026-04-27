@@ -1,0 +1,116 @@
+[
+  {
+    "id": "waterland",
+    "name_zh_cn": "水泽之境",
+    "name_zh_tw": "水澤之境",
+    "name_en": "Waters and Reeds",
+    "subtitle_zh_cn": "河洲、芦苇、雎鸠与不可抵达的爱慕",
+    "subtitle_zh_tw": "河洲、蘆葦、雎鳩與不可抵達的愛慕",
+    "subtitle_en": "River islets, reeds, water birds, and distant longing",
+    "mood": ["爱慕", "等待", "遥望", "不可得"],
+    "imagery": ["water", "reed", "bird", "mist"],
+    "climate": "mist",
+    "effect": "ripple",
+    "soundscape": ["water", "bird"],
+    "poem_ids": ["guan-ju", "jian-jia", "han-guang", "ze-bei"],
+    "position": {
+      "x": 52,
+      "y": 58
+    }
+  },
+  {
+    "id": "springlove",
+    "name_zh_cn": "桃林春野",
+    "name_zh_tw": "桃林春野",
+    "name_en": "Peach Blossom Fields",
+    "subtitle_zh_cn": "春水、桃花、蔓草与少年人的相逢",
+    "subtitle_zh_tw": "春水、桃花、蔓草與少年人的相逢",
+    "subtitle_en": "Spring water, peach blossoms, wild grass, and youthful encounters",
+    "mood": ["青春", "恋爱", "欢会", "羞怯"],
+    "imagery": ["peach", "grass", "spring", "dew"],
+    "climate": "spring",
+    "effect": "petals",
+    "soundscape": ["wind", "birds"],
+    "poem_ids": ["tao-yao", "jing-nv", "ye-you-man-cao", "zhen-wei", "mu-gua"],
+    "position": {
+      "x": 65,
+      "y": 48
+    }
+  },
+  {
+    "id": "fieldlife",
+    "name_zh_cn": "田畴人间",
+    "name_zh_tw": "田疇人間",
+    "name_en": "Fields of Human Life",
+    "subtitle_zh_cn": "农事、桑麻、劳作与人间烟火",
+    "subtitle_zh_tw": "農事、桑麻、勞作與人間煙火",
+    "subtitle_en": "Farming, mulberry fields, labor, and everyday life",
+    "mood": ["劳作", "生计", "怨刺", "烟火"],
+    "imagery": ["field", "village", "smoke", "harvest"],
+    "climate": "earth",
+    "effect": "dust",
+    "soundscape": ["field", "wind"],
+    "poem_ids": ["qi-yue", "fa-tan", "shuo-shu"],
+    "position": {
+      "x": 42,
+      "y": 64
+    }
+  },
+  {
+    "id": "frontier",
+    "name_zh_cn": "风雪征途",
+    "name_zh_tw": "風雪征途",
+    "name_en": "Frontier of Wind and Snow",
+    "subtitle_zh_cn": "车马、边地、归途与漫长的离别",
+    "subtitle_zh_tw": "車馬、邊地、歸途與漫長的離別",
+    "subtitle_en": "Chariots, frontier lands, homecoming, and long separation",
+    "mood": ["离别", "战争", "思归", "苍凉"],
+    "imagery": ["snow", "horse", "banner", "road"],
+    "climate": "snow",
+    "effect": "snow",
+    "soundscape": ["wind", "distant_horse"],
+    "poem_ids": ["cai-wei", "ji-gu", "dong-shan", "wu-yi", "jun-zi-yu-yi"],
+    "position": {
+      "x": 28,
+      "y": 35
+    }
+  },
+  {
+    "id": "ritual",
+    "name_zh_cn": "宗庙礼乐",
+    "name_zh_tw": "宗廟禮樂",
+    "name_en": "Ritual Halls and Ancestral Music",
+    "subtitle_zh_cn": "青铜、钟磬、祭祀与祖先的回声",
+    "subtitle_zh_tw": "青銅、鐘磬、祭祀與祖先的回聲",
+    "subtitle_en": "Bronze, bells, rituals, and ancestral echoes",
+    "mood": ["庄严", "秩序", "天命", "祖先"],
+    "imagery": ["bronze", "temple", "smoke", "stars"],
+    "climate": "ritual",
+    "effect": "incense",
+    "soundscape": ["bell", "low_wind"],
+    "poem_ids": [],
+    "position": {
+      "x": 50,
+      "y": 30
+    }
+  },
+  {
+    "id": "royal-center",
+    "name_zh_cn": "王畿旧梦",
+    "name_zh_tw": "王畿舊夢",
+    "name_en": "Old Dreams of the Royal Domain",
+    "subtitle_zh_cn": "城邑、古道、王风与礼制中心的余晖",
+    "subtitle_zh_tw": "城邑、古道、王風與禮制中心的餘暉",
+    "subtitle_en": "Cities, ancient roads, royal songs, and fading order",
+    "mood": ["怀古", "兴衰", "秩序", "失落"],
+    "imagery": ["city", "road", "sunset", "gate"],
+    "climate": "dusk",
+    "effect": "golden_mist",
+    "soundscape": ["distant_bell", "wind"],
+    "poem_ids": [],
+    "position": {
+      "x": 55,
+      "y": 42
+    }
+  }
+]
