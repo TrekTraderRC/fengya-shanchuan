@@ -5,13 +5,7 @@
   overflow: hidden;
   background: #07090c;
   color: #e6edf3;
-  /* font-family:
-    "Noto Serif SC",
-    "Songti SC",
-    "STSong",
-    "Microsoft YaHei",
-    serif; */
-  font-family: "Noto Serif SC", serif;
+  font-family: var(--font-zh);
 }
 
 .visual-map-bg {
@@ -170,7 +164,7 @@
 }
 
 .visual-header h1 {
-  font-family: "Noto Serif SC", serif;
+  font-family: var(--font-zh);
   margin: 0;
   font-size: 42px;
   letter-spacing: 0.2em;
@@ -380,14 +374,12 @@
 .poem-orbit {
   position: absolute;
   z-index: 18;
-  left: 50%;
-  top: 48%;
-  width: 560px;
-  max-width: 42vw;
+  width: 520px;
+  max-width: 34vw;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  transform: translate(-50%, -50%);
+  gap: 10px;
+  transform: translate(-50%, 0);
   justify-content: center;
   pointer-events: none;
 }
@@ -639,7 +631,7 @@
   min-height: 460px;
   display: grid;
   grid-template-columns: 42% 58%;
-  border-radius: 30px;
+  border-radius: 10px;
   overflow: hidden;
   background:
     linear-gradient(90deg, rgba(15, 20, 30, 0.95), rgba(8, 12, 20, 0.92)),
@@ -710,15 +702,16 @@
   content: "";
   position: absolute;
   inset: 18px;
-  border: 1px solid rgba(160, 200, 255, 0.22);
-  border-radius: 22px;
+  border: 1px solid rgba(160, 200, 255, 0.12);
+  border-radius: 18px;
   pointer-events: none;
+  z-index: 3;
 }
 
 .image-placeholder {
   width: 76%;
   aspect-ratio: 4 / 5;
-  border-radius: 24px;
+  border-radius: 18px;
   border: 1px dashed rgba(160, 200, 255, 0.42);
   background:
     radial-gradient(circle at center, rgba(120, 180, 255, 0.13), transparent 56%),
@@ -739,6 +732,54 @@
 .image-placeholder small {
   font-size: 13px;
   color: rgba(230, 237, 243, 0.55);
+}
+
+.poem-scene-panel {
+  position: relative;
+  width: calc(100% - 36px);
+  height: calc(100% - 36px);
+  margin: 18px;
+  overflow: hidden;
+  border-radius: 18px;
+  background:
+    linear-gradient(180deg, rgba(120, 180, 255, 0.08), rgba(5, 10, 18, 0.22));
+  border: 1px solid rgba(180, 220, 255, 0.18);
+  box-shadow:
+    inset 0 0 28px rgba(255, 255, 255, 0.04),
+    0 12px 36px rgba(0, 0, 0, 0.28);
+}
+
+.poem-scene-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 38%, transparent 42%, rgba(0, 0, 0, 0.18) 100%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04), transparent 18%, rgba(0, 0, 0, 0.2));
+  mix-blend-mode: multiply;
+}
+
+.poem-scene-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 18px;
+  filter: saturate(0.96) contrast(1.02) brightness(0.96);
+  transform: scale(1.015);
+}
+
+.poem-scene-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 28px;
+  color: rgba(230, 237, 243, 0.72);
+  text-align: center;
 }
 
 .poem-scroll-content {
@@ -782,7 +823,7 @@
 }
 
 .verse-chapter p {
-  font-family: "Noto Serif SC", serif;
+  font-family: var(--font-zh);
   font-weight: 400;
   margin: 0 0 7px;
   font-size: 18px;
@@ -901,6 +942,13 @@
   .poem-scroll-content h2 {
     font-size: 30px;
   } 
+}
+
+.en-text,
+.orbit-en,
+.poem-en-title,
+.panel-space-en {
+  font-family: var(--font-en);
 }
 
 /* =========================
@@ -1284,5 +1332,1771 @@
     filter: blur(0);
     text-shadow:
       0 0 4px rgba(120, 180, 255, 0.1);
+  }
+}
+
+/* =========================
+   VisualExplorePage V1.5
+   诗意山河 / 国风地理 双模式
+========================= */
+
+.visual-mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  border: 1px solid rgba(180, 215, 255, 0.2);
+  background: rgba(6, 12, 22, 0.48);
+  box-shadow:
+    inset 0 0 18px rgba(120, 180, 255, 0.06),
+    0 10px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(14px);
+}
+
+.visual-mode-toggle button {
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  border-color: transparent;
+  background: transparent;
+}
+
+.visual-mode-toggle button.active {
+  background:
+    linear-gradient(180deg, rgba(150, 205, 255, 0.28), rgba(70, 120, 180, 0.18)),
+    rgba(14, 26, 42, 0.72);
+  border-color: rgba(185, 225, 255, 0.5);
+  box-shadow:
+    0 0 18px rgba(120, 185, 255, 0.18),
+    inset 0 0 18px rgba(180, 220, 255, 0.08);
+}
+
+.visual-page.explore-poetic .visual-map-bg {
+  filter:
+    saturate(0.96)
+    contrast(1.1)
+    brightness(0.74)
+    hue-rotate(-16deg);
+}
+
+.visual-page.explore-poetic.region-active .visual-map-bg {
+  filter:
+    saturate(1.08)
+    contrast(1.16)
+    brightness(0.84)
+    hue-rotate(-28deg);
+}
+
+/* =========================
+   诗意空间热点
+========================= */
+
+.poetic-space-field {
+  width: 260px;
+  height: 260px;
+}
+
+.poetic-space-field .region-glow {
+  background:
+    radial-gradient(circle, rgba(220, 240, 255, 0.24), rgba(120, 190, 255, 0.08) 38%, transparent 72%);
+  filter: blur(1px);
+}
+
+.poetic-space-field .hotspot-pulse {
+  width: 17px;
+  height: 17px;
+  background: #dcefff;
+  box-shadow:
+    0 0 14px rgba(180, 225, 255, 0.96),
+    0 0 48px rgba(120, 190, 255, 0.68),
+    0 0 80px rgba(120, 190, 255, 0.22);
+}
+
+.poetic-space-field .hotspot-label {
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  padding: 7px 13px;
+  background:
+    linear-gradient(180deg, rgba(18, 30, 46, 0.82), rgba(7, 13, 24, 0.78));
+  border-color: rgba(190, 225, 255, 0.34);
+}
+
+.poetic-space-field.hovered .hotspot-label,
+.poetic-space-field.active .hotspot-label {
+  background:
+    linear-gradient(180deg, rgba(38, 62, 86, 0.9), rgba(12, 20, 34, 0.88));
+  border-color: rgba(215, 238, 255, 0.66);
+  box-shadow:
+    0 12px 34px rgba(0, 0, 0, 0.44),
+    0 0 28px rgba(150, 205, 255, 0.18);
+}
+
+/* 水泽 */
+.poetic-space-field.effect-ripple .region-glow {
+  background:
+    radial-gradient(circle, rgba(160, 225, 255, 0.34), rgba(70, 170, 220, 0.1) 42%, transparent 74%);
+}
+
+/* 桃林 */
+.poetic-space-field.effect-petals .region-glow {
+  background:
+    radial-gradient(circle, rgba(255, 202, 218, 0.32), rgba(255, 150, 180, 0.08) 42%, transparent 74%);
+}
+
+.poetic-space-field.effect-petals .hotspot-pulse {
+  background: #ffe4ec;
+  box-shadow:
+    0 0 14px rgba(255, 200, 220, 0.9),
+    0 0 48px rgba(255, 150, 185, 0.45);
+}
+
+/* 田畴 */
+.poetic-space-field.effect-dust .region-glow {
+  background:
+    radial-gradient(circle, rgba(245, 214, 150, 0.28), rgba(190, 130, 70, 0.08) 42%, transparent 74%);
+}
+
+.poetic-space-field.effect-dust .hotspot-pulse {
+  background: #f4d59e;
+  box-shadow:
+    0 0 14px rgba(244, 210, 150, 0.82),
+    0 0 46px rgba(200, 145, 85, 0.38);
+}
+
+/* 风雪 */
+.poetic-space-field.effect-snow .region-glow {
+  background:
+    radial-gradient(circle, rgba(235, 248, 255, 0.34), rgba(180, 220, 255, 0.1) 42%, transparent 74%);
+}
+
+.poetic-space-field.effect-snow .hotspot-pulse {
+  background: #f5fbff;
+  box-shadow:
+    0 0 16px rgba(230, 248, 255, 0.96),
+    0 0 52px rgba(180, 225, 255, 0.55);
+}
+
+/* 宗庙 */
+.poetic-space-field.effect-incense .region-glow {
+  background:
+    radial-gradient(circle, rgba(245, 198, 125, 0.28), rgba(150, 90, 45, 0.1) 42%, transparent 74%);
+}
+
+.poetic-space-field.effect-incense .hotspot-pulse {
+  background: #f0c27a;
+  box-shadow:
+    0 0 14px rgba(244, 190, 120, 0.82),
+    0 0 52px rgba(185, 110, 55, 0.38);
+}
+
+/* 王畿 */
+.poetic-space-field.effect-golden_mist .region-glow {
+  background:
+    radial-gradient(circle, rgba(255, 220, 145, 0.32), rgba(210, 145, 80, 0.1) 42%, transparent 74%);
+}
+
+.poetic-space-field.effect-golden_mist .hotspot-pulse {
+  background: #ffe1a6;
+  box-shadow:
+    0 0 14px rgba(255, 218, 150, 0.92),
+    0 0 52px rgba(210, 150, 80, 0.42);
+}
+
+/* =========================
+   诗意气候层
+========================= */
+
+.poetic-climate-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0;
+  animation: climateFadeIn 0.9s ease forwards;
+  mix-blend-mode: screen;
+}
+
+@keyframes climateFadeIn {
+  from {
+    opacity: 0;
+    filter: blur(10px);
+  }
+  to {
+    opacity: 0.88;
+    filter: blur(0);
+  }
+}
+
+.poetic-climate-layer::before,
+.poetic-climate-layer::after,
+.climate-grain {
+  content: "";
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+
+/* 水泽：水波 + 雾 */
+.poetic-climate-layer.effect-ripple::before {
+  left: 42%;
+  top: 52%;
+  width: 34vw;
+  height: 34vw;
+  border-radius: 999px;
+  border: 1px solid rgba(170, 225, 255, 0.28);
+  transform: translate(-50%, -50%);
+  animation: waterRing 4.8s ease-out infinite;
+}
+
+.poetic-climate-layer.effect-ripple::after {
+  left: 52%;
+  top: 57%;
+  width: 48vw;
+  height: 22vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(160, 220, 255, 0.16), transparent 64%);
+  filter: blur(18px);
+  transform: translate(-50%, -50%);
+  animation: waterMistDrift 9s ease-in-out infinite alternate;
+}
+
+@keyframes waterRing {
+  0% {
+    transform: translate(-50%, -50%) scale(0.28);
+    opacity: 0.64;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes waterMistDrift {
+  from {
+    transform: translate(-52%, -50%) scale(1);
+  }
+  to {
+    transform: translate(-48%, -54%) scale(1.12);
+  }
+}
+
+/* 桃林：花瓣 */
+.poetic-climate-layer.effect-petals .climate-grain {
+  width: 7px;
+  height: 11px;
+  border-radius: 80% 20% 80% 20%;
+  background: rgba(255, 205, 218, 0.68);
+  box-shadow:
+    8vw -6vh rgba(255, 205, 218, 0.38),
+    18vw 8vh rgba(255, 190, 210, 0.32),
+    28vw -10vh rgba(255, 215, 225, 0.4),
+    41vw 12vh rgba(255, 185, 205, 0.26),
+    58vw -4vh rgba(255, 210, 222, 0.34),
+    72vw 14vh rgba(255, 190, 210, 0.28);
+  animation: petalDrift 12s linear infinite;
+}
+
+.poetic-climate-layer.effect-petals .climate-grain-a {
+  left: 6vw;
+  top: 10vh;
+}
+
+.poetic-climate-layer.effect-petals .climate-grain-b {
+  left: 18vw;
+  top: 38vh;
+  animation-delay: -4s;
+}
+
+.poetic-climate-layer.effect-petals .climate-grain-c {
+  left: 2vw;
+  top: 64vh;
+  animation-delay: -8s;
+}
+
+@keyframes petalDrift {
+  from {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.8;
+  }
+  to {
+    transform: translate3d(88vw, 24vh, 0) rotate(280deg);
+    opacity: 0;
+  }
+}
+
+/* 田畴：尘光 / 炊烟 */
+.poetic-climate-layer.effect-dust::before {
+  left: 22vw;
+  bottom: 10vh;
+  width: 58vw;
+  height: 26vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(235, 190, 120, 0.18), transparent 70%);
+  filter: blur(22px);
+  animation: dustGlow 8s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(235, 205, 150, 0.28);
+  box-shadow:
+    10vw 7vh rgba(235, 205, 150, 0.16),
+    21vw 18vh rgba(235, 205, 150, 0.2),
+    34vw 10vh rgba(235, 205, 150, 0.14),
+    49vw 22vh rgba(235, 205, 150, 0.18),
+    62vw 12vh rgba(235, 205, 150, 0.14);
+  animation: dustRise 11s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-a {
+  left: 16vw;
+  bottom: 16vh;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-b {
+  left: 34vw;
+  bottom: 28vh;
+  animation-delay: -5s;
+}
+
+@keyframes dustGlow {
+  from {
+    opacity: 0.35;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0.72;
+    transform: translateY(-10px) scale(1.08);
+  }
+}
+
+@keyframes dustRise {
+  from {
+    transform: translateY(16px);
+    opacity: 0.18;
+  }
+  to {
+    transform: translateY(-26px);
+    opacity: 0.48;
+  }
+}
+
+/* 风雪：稀疏落雪 */
+.poetic-climate-layer.effect-snow .climate-grain {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(235, 248, 255, 0.84);
+  box-shadow:
+    8vw -7vh rgba(235, 248, 255, 0.62),
+    16vw 12vh rgba(235, 248, 255, 0.5),
+    28vw -14vh rgba(235, 248, 255, 0.58),
+    42vw 8vh rgba(235, 248, 255, 0.42),
+    57vw -8vh rgba(235, 248, 255, 0.5),
+    76vw 14vh rgba(235, 248, 255, 0.44);
+  animation: snowFall 10s linear infinite;
+}
+
+.poetic-climate-layer.effect-snow .climate-grain-a {
+  left: 4vw;
+  top: -8vh;
+}
+
+.poetic-climate-layer.effect-snow .climate-grain-b {
+  left: 18vw;
+  top: -18vh;
+  animation-delay: -3.5s;
+}
+
+.poetic-climate-layer.effect-snow .climate-grain-c {
+  left: 36vw;
+  top: -12vh;
+  animation-delay: -7s;
+}
+
+@keyframes snowFall {
+  from {
+    transform: translate3d(0, -12vh, 0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.72;
+  }
+  to {
+    transform: translate3d(18vw, 105vh, 0);
+    opacity: 0;
+  }
+}
+
+/* 宗庙：香烟 / 青铜暖光 */
+.poetic-climate-layer.effect-incense::before {
+  left: 48%;
+  top: 44%;
+  width: 42vw;
+  height: 42vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(230, 175, 100, 0.16), transparent 68%);
+  filter: blur(20px);
+  transform: translate(-50%, -50%);
+  animation: incenseGlow 8s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-incense::after {
+  left: 51%;
+  top: 52%;
+  width: 18vw;
+  height: 54vh;
+  border-radius: 999px;
+  background:
+    linear-gradient(to top, rgba(220, 180, 130, 0.16), transparent 72%);
+  filter: blur(18px);
+  transform: translate(-50%, -50%);
+  animation: incenseRise 10s ease-in-out infinite;
+}
+
+@keyframes incenseGlow {
+  from {
+    opacity: 0.28;
+    transform: translate(-50%, -50%) scale(0.92);
+  }
+  to {
+    opacity: 0.66;
+    transform: translate(-50%, -53%) scale(1.08);
+  }
+}
+
+@keyframes incenseRise {
+  from {
+    transform: translate(-52%, 12%) scaleX(0.82);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.56;
+  }
+  to {
+    transform: translate(-46%, -52%) scaleX(1.18);
+    opacity: 0;
+  }
+}
+
+/* 王畿：夕照金雾 */
+.poetic-climate-layer.effect-golden_mist::before {
+  right: -12vw;
+  top: 8vh;
+  width: 68vw;
+  height: 52vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(255, 205, 120, 0.22), transparent 64%);
+  filter: blur(26px);
+  animation: goldenMist 9s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-golden_mist::after {
+  left: 20vw;
+  bottom: 8vh;
+  width: 56vw;
+  height: 22vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(255, 222, 160, 0.12), transparent 70%);
+  filter: blur(20px);
+  animation: goldenMistLow 12s ease-in-out infinite alternate;
+}
+
+@keyframes goldenMist {
+  from {
+    transform: translateX(0) scale(1);
+    opacity: 0.34;
+  }
+  to {
+    transform: translateX(-4vw) scale(1.08);
+    opacity: 0.72;
+  }
+}
+
+@keyframes goldenMistLow {
+  from {
+    transform: translateY(0);
+    opacity: 0.24;
+  }
+  to {
+    transform: translateY(-18px);
+    opacity: 0.5;
+  }
+}
+
+/* =========================
+   诗意空间信息面板
+========================= */
+
+.panel-space-en {
+  margin: -6px 0 12px;
+  color: rgba(230, 237, 243, 0.55);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.space-meta {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(160, 200, 255, 0.18);
+}
+
+.space-meta > div {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.space-meta span {
+  color: rgba(170, 215, 255, 0.72);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.space-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.space-chip {
+  font-style: normal;
+  font-size: 12px;
+  color: rgba(230, 240, 255, 0.78);
+  padding: 5px 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(170, 215, 255, 0.18);
+  background:
+    linear-gradient(180deg, rgba(160, 200, 255, 0.1), rgba(80, 120, 180, 0.06)),
+    rgba(4, 10, 18, 0.26);
+}
+
+/* =========================
+   诗卷随诗意空间微调
+========================= */
+
+.poem-scroll-stage.scroll-effect-petals {
+  border-color: rgba(255, 205, 225, 0.28);
+  box-shadow:
+    0 28px 90px rgba(0, 0, 0, 0.68),
+    inset 0 0 48px rgba(255, 185, 215, 0.08);
+}
+
+.poem-scroll-stage.scroll-effect-dust,
+.poem-scroll-stage.scroll-effect-incense,
+.poem-scroll-stage.scroll-effect-golden_mist {
+  border-color: rgba(235, 190, 125, 0.26);
+  box-shadow:
+    0 28px 90px rgba(0, 0, 0, 0.68),
+    inset 0 0 48px rgba(230, 170, 100, 0.08);
+}
+
+.poem-scroll-stage.scroll-effect-snow {
+  border-color: rgba(220, 245, 255, 0.36);
+  box-shadow:
+    0 28px 90px rgba(0, 0, 0, 0.68),
+    inset 0 0 56px rgba(200, 235, 255, 0.1);
+}
+
+/* =========================
+   Mobile adjustments
+========================= */
+
+@media (max-width: 900px) {
+  .visual-mode-toggle {
+    order: 10;
+    width: 100%;
+  }
+
+  .visual-mode-toggle button {
+    flex: 1;
+  }
+
+  .poetic-space-field {
+    width: 190px;
+    height: 190px;
+  }
+
+  .space-meta > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .poetic-climate-layer {
+    opacity: 0.62;
+  }
+}
+
+/* =========================
+   V1.5 Enhancement
+   强化田畴 / 宗庙 / 王畿诗意气候效果
+   直接追加到 CSS 文件末尾
+========================= */
+
+/* 让这三个暖色效果不再被 screen 混合吃掉 */
+.poetic-climate-layer.effect-dust,
+.poetic-climate-layer.effect-incense,
+.poetic-climate-layer.effect-golden_mist {
+  mix-blend-mode: normal;
+  opacity: 0.95;
+}
+
+/* =========================
+   田畴人间：尘光 + 炊烟 + 田野浮尘
+========================= */
+
+.poetic-climate-layer.effect-dust::before {
+  left: 12vw;
+  bottom: 4vh;
+  width: 76vw;
+  height: 38vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 35% 55%, rgba(238, 194, 112, 0.24), transparent 48%),
+    radial-gradient(circle at 62% 42%, rgba(160, 105, 48, 0.16), transparent 56%),
+    linear-gradient(to top, rgba(190, 132, 66, 0.16), transparent 72%);
+  filter: blur(18px);
+  animation: fieldDustGlow 7s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-dust::after {
+  left: 34vw;
+  bottom: 12vh;
+  width: 34vw;
+  height: 46vh;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      to top,
+      rgba(230, 196, 135, 0.2),
+      rgba(210, 165, 100, 0.12) 42%,
+      transparent 78%
+    );
+  filter: blur(20px);
+  transform: rotate(-7deg);
+  animation: fieldSmokeRise 9s ease-in-out infinite;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(246, 220, 162, 0.58);
+  box-shadow:
+    7vw 4vh rgba(246, 220, 162, 0.24),
+    14vw 15vh rgba(246, 220, 162, 0.28),
+    23vw 7vh rgba(246, 220, 162, 0.22),
+    35vw 20vh rgba(246, 220, 162, 0.2),
+    49vw 9vh rgba(246, 220, 162, 0.24),
+    61vw 22vh rgba(246, 220, 162, 0.18),
+    73vw 12vh rgba(246, 220, 162, 0.2),
+    81vw 28vh rgba(246, 220, 162, 0.16);
+  animation: fieldDustFloat 10s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-a {
+  left: 8vw;
+  bottom: 14vh;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-b {
+  left: 18vw;
+  bottom: 28vh;
+  animation-delay: -3.5s;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-c {
+  left: 4vw;
+  bottom: 42vh;
+  animation-delay: -7s;
+}
+
+@keyframes fieldDustGlow {
+  from {
+    opacity: 0.45;
+    transform: translateY(8px) scale(0.98);
+  }
+
+  to {
+    opacity: 0.88;
+    transform: translateY(-10px) scale(1.08);
+  }
+}
+
+@keyframes fieldSmokeRise {
+  0% {
+    opacity: 0;
+    transform: translateY(26px) rotate(-8deg) scaleX(0.82);
+  }
+
+  35% {
+    opacity: 0.62;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-52px) rotate(5deg) scaleX(1.18);
+  }
+}
+
+@keyframes fieldDustFloat {
+  from {
+    opacity: 0.24;
+    transform: translate3d(-12px, 18px, 0);
+  }
+
+  to {
+    opacity: 0.72;
+    transform: translate3d(18px, -34px, 0);
+  }
+}
+
+/* =========================
+   宗庙礼乐：青铜光 + 香烟 + 钟磬余波
+========================= */
+
+.poetic-climate-layer.effect-incense::before {
+  left: 50%;
+  top: 46%;
+  width: 46vw;
+  height: 46vw;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(238, 184, 100, 0.26), transparent 42%),
+    radial-gradient(circle, rgba(72, 122, 118, 0.18), transparent 68%);
+  filter: blur(22px);
+  transform: translate(-50%, -50%);
+  animation: bronzeHaloPulse 6.8s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-incense::after {
+  left: 50%;
+  bottom: 7vh;
+  width: 24vw;
+  height: 72vh;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      to top,
+      rgba(230, 190, 132, 0.22),
+      rgba(190, 155, 118, 0.15) 36%,
+      rgba(180, 220, 210, 0.08) 62%,
+      transparent 86%
+    );
+  filter: blur(18px);
+  transform: translateX(-50%);
+  animation: templeIncenseRise 11s ease-in-out infinite;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain {
+  left: 50%;
+  top: 48%;
+  width: 18vw;
+  height: 18vw;
+  border-radius: 999px;
+  border: 1px solid rgba(238, 198, 132, 0.28);
+  transform: translate(-50%, -50%);
+  animation: ritualBellWave 5.6s ease-out infinite;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-b {
+  animation-delay: 1.8s;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-c {
+  animation-delay: 3.6s;
+}
+
+@keyframes bronzeHaloPulse {
+  from {
+    opacity: 0.38;
+    transform: translate(-50%, -50%) scale(0.86);
+  }
+
+  to {
+    opacity: 0.88;
+    transform: translate(-50%, -50%) scale(1.14);
+  }
+}
+
+@keyframes templeIncenseRise {
+  0% {
+    opacity: 0;
+    transform: translate(-52%, 14%) scaleX(0.72);
+  }
+
+  32% {
+    opacity: 0.72;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-46%, -42%) scaleX(1.25);
+  }
+}
+
+@keyframes ritualBellWave {
+  0% {
+    opacity: 0.58;
+    transform: translate(-50%, -50%) scale(0.32);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.6);
+  }
+}
+
+/* =========================
+   王畿旧梦：夕照 + 金雾 + 古城余晖
+========================= */
+
+.poetic-climate-layer.effect-golden_mist::before {
+  right: -18vw;
+  top: -10vh;
+  width: 86vw;
+  height: 72vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 68% 35%, rgba(255, 214, 132, 0.32), transparent 36%),
+    radial-gradient(circle at 42% 62%, rgba(210, 132, 68, 0.17), transparent 56%),
+    linear-gradient(135deg, transparent 0%, rgba(255, 196, 112, 0.14) 48%, transparent 78%);
+  filter: blur(20px);
+  animation: royalSunsetDrift 8.5s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-golden_mist::after {
+  left: 18vw;
+  bottom: 3vh;
+  width: 70vw;
+  height: 34vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(255, 225, 166, 0.18), transparent 58%),
+    linear-gradient(to top, rgba(195, 126, 64, 0.18), transparent 78%);
+  filter: blur(22px);
+  animation: royalLowMist 10.5s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-golden_mist .climate-grain {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 226, 166, 0.72);
+  box-shadow:
+    10vw 5vh rgba(255, 226, 166, 0.28),
+    21vw 16vh rgba(255, 210, 140, 0.24),
+    33vw 8vh rgba(255, 226, 166, 0.28),
+    47vw 21vh rgba(255, 198, 118, 0.2),
+    59vw 12vh rgba(255, 226, 166, 0.24),
+    72vw 26vh rgba(255, 210, 140, 0.18);
+  animation: royalDustFloat 12s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-golden_mist .climate-grain-a {
+  left: 16vw;
+  top: 22vh;
+}
+
+.poetic-climate-layer.effect-golden_mist .climate-grain-b {
+  left: 28vw;
+  top: 48vh;
+  animation-delay: -4s;
+}
+
+.poetic-climate-layer.effect-golden_mist .climate-grain-c {
+  left: 5vw;
+  top: 66vh;
+  animation-delay: -8s;
+}
+
+@keyframes royalSunsetDrift {
+  from {
+    opacity: 0.42;
+    transform: translateX(0) scale(0.96);
+  }
+
+  to {
+    opacity: 0.92;
+    transform: translateX(-5vw) scale(1.08);
+  }
+}
+
+@keyframes royalLowMist {
+  from {
+    opacity: 0.3;
+    transform: translateY(12px) scale(0.96);
+  }
+
+  to {
+    opacity: 0.72;
+    transform: translateY(-16px) scale(1.08);
+  }
+}
+
+@keyframes royalDustFloat {
+  from {
+    opacity: 0.28;
+    transform: translate3d(-14px, 12px, 0);
+  }
+
+  to {
+    opacity: 0.76;
+    transform: translate3d(20px, -28px, 0);
+  }
+}
+
+/* =========================
+   V1.6 Enhancement
+   强化 宗庙礼乐 / 水泽之境
+   直接追加到 CSS 文件末尾
+========================= */
+
+/* =========================
+   水泽之境：更明显的水波 + 水面雾光 + 漂浮水气
+========================= */
+
+.poetic-climate-layer.effect-ripple {
+  mix-blend-mode: screen;
+  opacity: 1;
+}
+
+.poetic-climate-layer.effect-ripple::before {
+  left: 44%;
+  top: 56%;
+  width: 40vw;
+  height: 40vw;
+  border-radius: 999px;
+  border: 1px solid rgba(175, 232, 255, 0.36);
+  box-shadow:
+    0 0 0 10px rgba(150, 220, 255, 0.05),
+    0 0 0 22px rgba(120, 205, 255, 0.035);
+  transform: translate(-50%, -50%);
+  animation: waterRingMain 4.6s ease-out infinite;
+}
+
+.poetic-climate-layer.effect-ripple::after {
+  left: 50%;
+  top: 60%;
+  width: 64vw;
+  height: 26vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(170, 225, 255, 0.22), transparent 52%),
+    linear-gradient(to right,
+      transparent 0%,
+      rgba(170, 225, 255, 0.06) 18%,
+      rgba(210, 245, 255, 0.12) 50%,
+      rgba(170, 225, 255, 0.06) 82%,
+      transparent 100%);
+  filter: blur(16px);
+  transform: translate(-50%, -50%);
+  animation: waterSurfaceGlow 8s ease-in-out infinite alternate;
+}
+
+/* 用三个 climate-grain 再做三层扩散波纹 */
+.poetic-climate-layer.effect-ripple .climate-grain {
+  left: 44%;
+  top: 56%;
+  width: 22vw;
+  height: 22vw;
+  border-radius: 999px;
+  border: 1px solid rgba(185, 235, 255, 0.22);
+  background: radial-gradient(circle, rgba(180, 235, 255, 0.08), transparent 62%);
+  transform: translate(-50%, -50%);
+  animation: waterRingSecondary 6.4s ease-out infinite;
+}
+
+.poetic-climate-layer.effect-ripple .climate-grain-a {
+  animation-delay: 0s;
+}
+
+.poetic-climate-layer.effect-ripple .climate-grain-b {
+  animation-delay: 1.8s;
+}
+
+.poetic-climate-layer.effect-ripple .climate-grain-c {
+  animation-delay: 3.6s;
+}
+
+/* 额外叠一点漂浮水气 */
+.poetic-climate-layer.effect-ripple .climate-grain::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 36vw;
+  height: 16vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(190, 235, 255, 0.12), transparent 70%);
+  filter: blur(18px);
+  transform: translate(-50%, -50%);
+  animation: waterBreath 7.6s ease-in-out infinite alternate;
+}
+
+@keyframes waterRingMain {
+  0% {
+    transform: translate(-50%, -50%) scale(0.22);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.85);
+    opacity: 0;
+  }
+}
+
+@keyframes waterRingSecondary {
+  0% {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 0.52;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.25);
+    opacity: 0;
+  }
+}
+
+@keyframes waterSurfaceGlow {
+  from {
+    opacity: 0.35;
+    transform: translate(-50%, -50%) scale(0.98);
+  }
+  to {
+    opacity: 0.88;
+    transform: translate(-50%, -53%) scale(1.08);
+  }
+}
+
+@keyframes waterBreath {
+  from {
+    opacity: 0.24;
+    transform: translate(-52%, -50%) scale(0.94);
+  }
+  to {
+    opacity: 0.52;
+    transform: translate(-48%, -54%) scale(1.1);
+  }
+}
+
+/* =========================
+   宗庙礼乐：加强礼乐感
+   香烟 + 青铜光 + 回响波纹 + 浮动音符
+========================= */
+
+.poetic-climate-layer.effect-incense {
+  mix-blend-mode: normal;
+  opacity: 1;
+}
+
+.poetic-climate-layer.effect-incense::before {
+  left: 50%;
+  top: 46%;
+  width: 48vw;
+  height: 48vw;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(238, 188, 110, 0.28), transparent 40%),
+    radial-gradient(circle, rgba(78, 125, 118, 0.2), transparent 68%);
+  filter: blur(20px);
+  transform: translate(-50%, -50%);
+  animation: bronzeHaloPulseStrong 6.5s ease-in-out infinite alternate;
+}
+
+.poetic-climate-layer.effect-incense::after {
+  left: 50%;
+  bottom: 6vh;
+  width: 26vw;
+  height: 76vh;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      to top,
+      rgba(232, 194, 138, 0.24),
+      rgba(205, 166, 120, 0.16) 34%,
+      rgba(180, 220, 210, 0.08) 60%,
+      transparent 86%
+    );
+  filter: blur(16px);
+  transform: translateX(-50%);
+  animation: templeIncenseRiseStrong 10s ease-in-out infinite;
+}
+
+/* 三层礼乐回响波纹 */
+.poetic-climate-layer.effect-incense .climate-grain {
+  left: 50%;
+  top: 48%;
+  width: 20vw;
+  height: 20vw;
+  border-radius: 999px;
+  border: 1px solid rgba(240, 202, 138, 0.26);
+  background: radial-gradient(circle, rgba(230, 188, 118, 0.05), transparent 72%);
+  transform: translate(-50%, -50%);
+  animation: ritualBellWaveStrong 5.2s ease-out infinite;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-a {
+  animation-delay: 0s;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-b {
+  animation-delay: 1.6s;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-c {
+  animation-delay: 3.2s;
+}
+
+/* 给三个 grain 加轻微漂浮音符 */
+.poetic-climate-layer.effect-incense .climate-grain::before {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 22px;
+  color: rgba(245, 214, 155, 0.42);
+  text-shadow:
+    0 0 12px rgba(245, 214, 155, 0.18),
+    0 0 24px rgba(205, 165, 110, 0.12);
+  animation: ritualNoteFloat 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-a::before {
+  content: "♪";
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-b::before {
+  content: "♫";
+}
+
+.poetic-climate-layer.effect-incense .climate-grain-c::before {
+  content: "♪";
+}
+
+/* 再叠一层更淡的大音符背景 */
+.poetic-climate-layer.effect-incense .climate-grain::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 26vw;
+  height: 26vw;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(235, 190, 120, 0.08), transparent 72%);
+  transform: translate(-50%, -50%);
+  filter: blur(16px);
+}
+
+@keyframes bronzeHaloPulseStrong {
+  from {
+    opacity: 0.4;
+    transform: translate(-50%, -50%) scale(0.84);
+  }
+  to {
+    opacity: 0.96;
+    transform: translate(-50%, -50%) scale(1.18);
+  }
+}
+
+@keyframes templeIncenseRiseStrong {
+  0% {
+    opacity: 0;
+    transform: translate(-52%, 12%) scaleX(0.7);
+  }
+  30% {
+    opacity: 0.76;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-46%, -46%) scaleX(1.28);
+  }
+}
+
+@keyframes ritualBellWaveStrong {
+  0% {
+    opacity: 0.62;
+    transform: translate(-50%, -50%) scale(0.28);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.9);
+  }
+}
+
+@keyframes ritualNoteFloat {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 12px) scale(0.9);
+  }
+  20% {
+    opacity: 0.48;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -42px) scale(1.08);
+  }
+}
+
+/* =========================
+   V1.7 Enhancement
+   田畴人间：炊烟 / 灶火 / 人间烟火
+   直接追加到 CSS 文件末尾
+========================= */
+
+.poetic-climate-layer.effect-dust {
+  mix-blend-mode: normal;
+  opacity: 1;
+}
+
+/* 地表暖光：像村落炊火、日暮田畴 */
+.poetic-climate-layer.effect-dust::before {
+  left: 16vw;
+  bottom: 2vh;
+  width: 70vw;
+  height: 34vh;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 50% 70%, rgba(255, 180, 96, 0.18), transparent 34%),
+    radial-gradient(circle at 28% 76%, rgba(236, 145, 78, 0.14), transparent 22%),
+    radial-gradient(circle at 72% 72%, rgba(246, 166, 88, 0.12), transparent 24%),
+    linear-gradient(to top, rgba(190, 120, 58, 0.14), transparent 72%);
+  filter: blur(20px);
+  animation: hearthFieldGlow 7.5s ease-in-out infinite alternate;
+}
+
+/* 中央淡烟带：像晚炊上升 */
+.poetic-climate-layer.effect-dust::after {
+  left: 36vw;
+  bottom: 10vh;
+  width: 28vw;
+  height: 44vh;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      to top,
+      rgba(245, 206, 160, 0.18),
+      rgba(218, 176, 136, 0.12) 38%,
+      rgba(180, 168, 156, 0.08) 62%,
+      transparent 86%
+    );
+  filter: blur(20px);
+  transform: rotate(-6deg);
+  animation: villageSmokeRise 10s ease-in-out infinite;
+}
+
+/* 三处村火 / 炊烟节点 */
+.poetic-climate-layer.effect-dust .climate-grain {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 216, 166, 0.85);
+  box-shadow:
+    0 0 8px rgba(255, 198, 118, 0.55),
+    0 0 18px rgba(255, 146, 86, 0.28);
+  animation: emberPulse 3.4s ease-in-out infinite;
+}
+
+/* 小灶火上方的炊烟 */
+.poetic-climate-layer.effect-dust .climate-grain::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  width: 58px;
+  height: 180px;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      to top,
+      rgba(240, 212, 184, 0.22),
+      rgba(215, 190, 170, 0.14) 34%,
+      rgba(185, 185, 185, 0.08) 58%,
+      transparent 84%
+    );
+  filter: blur(12px);
+  transform: translateX(-50%);
+  animation: cookingSmokeCurl 8.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* 灶火周围的余温光圈 */
+.poetic-climate-layer.effect-dust .climate-grain::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 178, 102, 0.18), transparent 68%);
+  filter: blur(10px);
+  transform: translate(-50%, -50%);
+  animation: emberAura 4.4s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+/* 三个点位：像几处村落灶火 */
+.poetic-climate-layer.effect-dust .climate-grain-a {
+  left: 30vw;
+  bottom: 13vh;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-b {
+  left: 48vw;
+  bottom: 18vh;
+  animation-delay: -1.2s;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-c {
+  left: 63vw;
+  bottom: 11vh;
+  animation-delay: -2.4s;
+}
+
+/* 可以再加一点散落火星感 */
+.poetic-climate-layer.effect-dust .climate-grain-a,
+.poetic-climate-layer.effect-dust .climate-grain-b,
+.poetic-climate-layer.effect-dust .climate-grain-c {
+  position: absolute;
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-a {
+  box-shadow:
+    0 0 8px rgba(255, 198, 118, 0.55),
+    0 0 18px rgba(255, 146, 86, 0.28),
+    36px -12px 0 -3px rgba(255, 220, 166, 0.20),
+    72px -28px 0 -5px rgba(255, 220, 166, 0.14);
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-b {
+  box-shadow:
+    0 0 8px rgba(255, 198, 118, 0.55),
+    0 0 18px rgba(255, 146, 86, 0.28),
+    -30px -16px 0 -4px rgba(255, 220, 166, 0.18),
+    44px -22px 0 -5px rgba(255, 220, 166, 0.12);
+}
+
+.poetic-climate-layer.effect-dust .climate-grain-c {
+  box-shadow:
+    0 0 8px rgba(255, 198, 118, 0.55),
+    0 0 18px rgba(255, 146, 86, 0.28),
+    -24px -10px 0 -4px rgba(255, 220, 166, 0.18),
+    28px -18px 0 -5px rgba(255, 220, 166, 0.12);
+}
+
+@keyframes hearthFieldGlow {
+  from {
+    opacity: 0.34;
+    transform: translateY(6px) scale(0.98);
+  }
+
+  to {
+    opacity: 0.82;
+    transform: translateY(-10px) scale(1.06);
+  }
+}
+
+@keyframes villageSmokeRise {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) rotate(-8deg) scaleX(0.82);
+  }
+
+  28% {
+    opacity: 0.62;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-52px) rotate(5deg) scaleX(1.18);
+  }
+}
+
+@keyframes cookingSmokeCurl {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(12px) scaleX(0.8);
+  }
+
+  20% {
+    opacity: 0.52;
+  }
+
+  60% {
+    opacity: 0.34;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(-42%) translateY(-40px) scaleX(1.18);
+  }
+}
+
+@keyframes emberPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.95);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes emberAura {
+  from {
+    opacity: 0.22;
+    transform: translate(-50%, -50%) scale(0.92);
+  }
+
+  to {
+    opacity: 0.58;
+    transform: translate(-50%, -50%) scale(1.16);
+  }
+}
+
+/* =========================================
+   Poetic Space Markers / 诗意山河徽记节点
+   追加到 VisualExplorePage.css 最末尾
+========================================= */
+
+.poetic-space-hotspot {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #eaf3ff;
+}
+
+.poetic-space-marker {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+}
+
+.poetic-space-marker-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 244, 224, 0.16), transparent 70%);
+  filter: blur(10px);
+  transform: scale(1.08);
+  opacity: 0.9;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.poetic-space-marker-core {
+  position: relative;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(180deg, rgba(16, 28, 44, 0.9), rgba(7, 12, 20, 0.88));
+  border: 1px solid rgba(228, 236, 246, 0.24);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(255, 255, 255, 0.04);
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease,
+    background 0.22s ease;
+}
+
+.poetic-marker-svg {
+  width: 20px;
+  height: 20px;
+  stroke: rgba(255, 244, 220, 0.94);
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+
+.poetic-space-label {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(10, 18, 30, 0.82);
+  border: 1px solid rgba(160, 200, 255, 0.28);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+  color: #eaf3ff;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    background 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+/* Hover / Active */
+.poetic-space-hotspot:hover .poetic-space-marker-glow,
+.poetic-space-hotspot.active .poetic-space-marker-glow {
+  transform: scale(1.22);
+  opacity: 1;
+}
+
+.poetic-space-hotspot:hover .poetic-space-marker-core,
+.poetic-space-hotspot.active .poetic-space-marker-core {
+  transform: translateY(-2px) scale(1.06);
+  border-color: rgba(240, 240, 232, 0.48);
+}
+
+.poetic-space-hotspot:hover .poetic-space-label,
+.poetic-space-hotspot.active .poetic-space-label {
+  transform: translateY(-2px);
+  border-color: rgba(190, 220, 255, 0.56);
+  background: rgba(20, 34, 54, 0.9);
+}
+
+/* 不同意境：不同色相气场 */
+
+/* 水泽之境 */
+.marker-ripple .poetic-space-marker-glow {
+  background: radial-gradient(circle, rgba(184, 232, 255, 0.22), transparent 72%);
+}
+.marker-ripple .poetic-space-marker-core {
+  box-shadow:
+    0 0 18px rgba(153, 221, 255, 0.16),
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(210, 240, 255, 0.05);
+}
+.marker-ripple .poetic-marker-svg {
+  stroke: rgba(214, 243, 255, 0.95);
+}
+
+/* 桃林春野 */
+.marker-blossom .poetic-space-marker-glow {
+  background: radial-gradient(circle, rgba(255, 212, 230, 0.24), transparent 72%);
+}
+.marker-blossom .poetic-space-marker-core {
+  box-shadow:
+    0 0 18px rgba(255, 204, 224, 0.16),
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(255, 224, 232, 0.05);
+}
+.marker-blossom .poetic-marker-svg {
+  stroke: rgba(255, 228, 240, 0.95);
+}
+
+/* 田畴人间 */
+.marker-harvest .poetic-space-marker-glow {
+  background: radial-gradient(circle, rgba(255, 220, 154, 0.24), transparent 72%);
+}
+.marker-harvest .poetic-space-marker-core {
+  box-shadow:
+    0 0 18px rgba(246, 198, 104, 0.18),
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(255, 217, 158, 0.05);
+}
+.marker-harvest .poetic-marker-svg {
+  stroke: rgba(255, 232, 186, 0.96);
+}
+
+/* 风雪征途 */
+.marker-sword-wall .poetic-space-marker-glow {
+  background: radial-gradient(circle, rgba(220, 230, 245, 0.16), transparent 72%);
+}
+.marker-sword-wall .poetic-space-marker-core {
+  box-shadow:
+    0 0 18px rgba(220, 230, 245, 0.12),
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(245, 248, 255, 0.04);
+}
+.marker-sword-wall .poetic-marker-svg {
+  stroke: rgba(240, 244, 250, 0.94);
+}
+
+/* 宗庙礼乐 */
+.marker-bell .poetic-space-marker-glow {
+  background: radial-gradient(circle, rgba(255, 214, 144, 0.24), transparent 72%);
+}
+.marker-bell .poetic-space-marker-core {
+  box-shadow:
+    0 0 18px rgba(244, 191, 106, 0.18),
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(255, 212, 140, 0.05);
+}
+.marker-bell .poetic-marker-svg {
+  stroke: rgba(255, 224, 174, 0.96);
+}
+
+/* 王畿旧梦 */
+.marker-ding .poetic-space-marker-glow {
+  background: radial-gradient(circle, rgba(245, 219, 155, 0.22), transparent 72%);
+}
+.marker-ding .poetic-space-marker-core {
+  box-shadow:
+    0 0 18px rgba(234, 196, 120, 0.16),
+    0 8px 24px rgba(0, 0, 0, 0.35),
+    inset 0 0 14px rgba(255, 221, 168, 0.04);
+}
+.marker-ding .poetic-marker-svg {
+  stroke: rgba(248, 227, 188, 0.95);
+}
+
+.marker-blossom .poetic-marker-svg {
+  stroke-width: 1.35;
+}
+
+.marker-bell .poetic-marker-svg,
+.marker-ding .poetic-marker-svg {
+  stroke-width: 1.45;
+}
+
+/* =========================
+   V1.8 Enhancement
+   风雪征途：增强飘雪密度与雪花形态
+   直接追加到 VisualExplorePage.css 末尾
+========================= */
+
+.poetic-climate-layer.effect-snow {
+  mix-blend-mode: screen;
+  opacity: 1;
+}
+
+/* 基础雪点：密度增强 */
+.poetic-climate-layer.effect-snow .climate-grain {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(238, 248, 255, 0.9);
+  box-shadow:
+    5vw -8vh rgba(238, 248, 255, 0.72),
+    11vw 4vh rgba(238, 248, 255, 0.62),
+    17vw -14vh rgba(238, 248, 255, 0.68),
+    24vw 10vh rgba(238, 248, 255, 0.52),
+    31vw -4vh rgba(238, 248, 255, 0.6),
+    38vw 16vh rgba(238, 248, 255, 0.48),
+    45vw -12vh rgba(238, 248, 255, 0.64),
+    53vw 7vh rgba(238, 248, 255, 0.5),
+    61vw -6vh rgba(238, 248, 255, 0.58),
+    69vw 13vh rgba(238, 248, 255, 0.48),
+    76vw -16vh rgba(238, 248, 255, 0.62),
+    84vw 5vh rgba(238, 248, 255, 0.5),
+    91vw -9vh rgba(238, 248, 255, 0.54);
+  animation: strongerSnowFall 8.5s linear infinite;
+}
+
+/* 三层错位，制造更密的雪幕 */
+.poetic-climate-layer.effect-snow .climate-grain-a {
+  left: -4vw;
+  top: -12vh;
+}
+
+.poetic-climate-layer.effect-snow .climate-grain-b {
+  left: 8vw;
+  top: -24vh;
+  animation-delay: -2.8s;
+  opacity: 0.78;
+  transform: scale(0.82);
+}
+
+.poetic-climate-layer.effect-snow .climate-grain-c {
+  left: 22vw;
+  top: -18vh;
+  animation-delay: -5.6s;
+  opacity: 0.66;
+  transform: scale(1.12);
+}
+
+/* 给雪花增加轻微雪晶形态 */
+.poetic-climate-layer.effect-snow .climate-grain::before,
+.poetic-climate-layer.effect-snow .climate-grain::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 11px;
+  height: 1px;
+  border-radius: 999px;
+  background: rgba(238, 248, 255, 0.42);
+  transform: translate(-50%, -50%);
+  filter: blur(0.2px);
+}
+
+.poetic-climate-layer.effect-snow .climate-grain::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+/* 飘雪：向右下斜落，有风感 */
+@keyframes strongerSnowFall {
+  0% {
+    transform: translate3d(0, -18vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.86;
+  }
+
+  70% {
+    opacity: 0.72;
+  }
+
+  100% {
+    transform: translate3d(24vw, 112vh, 0) rotate(38deg);
+    opacity: 0;
+  }
+}
+
+/* 风雪征途被选中时，增加一层冷雾 */
+.visual-page.active-effect-snow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 22% 44%, rgba(220, 238, 255, 0.12), transparent 30%),
+    linear-gradient(115deg, rgba(220, 238, 255, 0.08), transparent 44%, rgba(80, 100, 125, 0.08));
+  mix-blend-mode: screen;
+  animation: frontierColdMist 7s ease-in-out infinite alternate;
+}
+
+@keyframes frontierColdMist {
+  from {
+    opacity: 0.26;
+    transform: translateX(-1vw);
+  }
+
+  to {
+    opacity: 0.58;
+    transform: translateX(2vw);
   }
 }

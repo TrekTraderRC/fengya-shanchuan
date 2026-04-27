@@ -42,6 +42,11 @@
     "short_intro_zh_tw": "以河洲、水鳥與溫柔情思展開《詩經》中最經典的愛情空間。",
     "short_intro_en": "One of the most iconic love poems in the Book of Songs, unfolding through river islets, waterbirds, and gentle longing.",
 
+    "scene_image": "/images/poem-scenes/zhou-nan/guan-ju.png",
+    "scene_alt_zh_cn": "晨雾水洲，雎鸠相鸣，女子采荇。",
+    "scene_alt_zh_tw": "晨霧水洲，雎鳩相鳴，女子采荇。",
+    "scene_alt_en": "A misty river islet at dawn, with calling waterbirds and a woman gathering aquatic plants.",
+
     "ancient_region_zh_cn": "周南",
     "ancient_region_zh_tw": "周南",
     "ancient_region_en": "Zhounan",

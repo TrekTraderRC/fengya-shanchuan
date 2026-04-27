@@ -1,6 +1,7 @@
 [
   {
     "id": "waterland",
+    "markerIcon": "ripple",
     "name_zh_cn": "水泽之境",
     "name_zh_tw": "水澤之境",
     "name_en": "Waters and Reeds",
@@ -14,12 +15,13 @@
     "soundscape": ["water", "bird"],
     "poem_ids": ["guan-ju", "jian-jia", "han-guang", "ze-bei"],
     "position": {
-      "x": 52,
-      "y": 58
+      "x": 50,
+      "y": 20
     }
   },
   {
     "id": "springlove",
+    "markerIcon": "blossom",
     "name_zh_cn": "桃林春野",
     "name_zh_tw": "桃林春野",
     "name_en": "Peach Blossom Fields",
@@ -33,12 +35,13 @@
     "soundscape": ["wind", "birds"],
     "poem_ids": ["tao-yao", "jing-nv", "ye-you-man-cao", "zhen-wei", "mu-gua"],
     "position": {
-      "x": 65,
-      "y": 48
+      "x": 78,
+      "y": 45
     }
   },
   {
     "id": "fieldlife",
+    "markerIcon": "harvest",
     "name_zh_cn": "田畴人间",
     "name_zh_tw": "田疇人間",
     "name_en": "Fields of Human Life",
@@ -52,12 +55,13 @@
     "soundscape": ["field", "wind"],
     "poem_ids": ["qi-yue", "fa-tan", "shuo-shu"],
     "position": {
-      "x": 42,
-      "y": 64
+      "x": 50,
+      "y": 78
     }
   },
   {
     "id": "frontier",
+    "markerIcon": "sword-wall",
     "name_zh_cn": "风雪征途",
     "name_zh_tw": "風雪征途",
     "name_en": "Frontier of Wind and Snow",
@@ -71,12 +75,13 @@
     "soundscape": ["wind", "distant_horse"],
     "poem_ids": ["cai-wei", "ji-gu", "dong-shan", "wu-yi", "jun-zi-yu-yi"],
     "position": {
-      "x": 28,
-      "y": 35
+      "x": 22,
+      "y": 45
     }
   },
   {
     "id": "ritual",
+    "markerIcon": "bell",
     "name_zh_cn": "宗庙礼乐",
     "name_zh_tw": "宗廟禮樂",
     "name_en": "Ritual Halls and Ancestral Music",
@@ -90,12 +95,13 @@
     "soundscape": ["bell", "low_wind"],
     "poem_ids": [],
     "position": {
-      "x": 50,
-      "y": 30
+      "x": 55,
+      "y": 53
     }
   },
   {
     "id": "royal-center",
+    "markerIcon": "ding",
     "name_zh_cn": "王畿旧梦",
     "name_zh_tw": "王畿舊夢",
     "name_en": "Old Dreams of the Royal Domain",
@@ -109,8 +115,8 @@
     "soundscape": ["distant_bell", "wind"],
     "poem_ids": [],
     "position": {
-      "x": 55,
-      "y": 42
+      "x": 47,
+      "y": 48
     }
   }
 ]
